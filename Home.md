@@ -1,1 +1,22 @@
 Welcome to the Orcsy wiki!
+
+Design Documentation:
+* [design-task-subagents.md](../../tree/main/docs/design-task-subagents.md)
+* [design-team-memory-phase1.md](../../tree/main/docs/design-team-memory-phase1.md)
+* [plan-v1-trusted-pipeline.md](../../tree/main/docs/plan-v1-trusted-pipeline.md)
+* [api.md](../../tree/main/docs/api.md)
+* [architecture.md](../../tree/main/docs/architecture.md)
+* [design-audit.md](../../tree/main/docs/design-audit.md)
+* [design-budget-guard.md](../../tree/main/docs/design-budget-guard.md)
+* [design-circuit-breaker.md](../../tree/main/docs/design-circuit-breaker.md)
+* [design-data-masking.md](../../tree/main/docs/design-data-masking.md)
+* [design-egress.md](../../tree/main/docs/35210132/design-egress.md)
+* [design-local-debug-tools.md](../../tree/main/docs/design-local-debug-tools.md)
+* [design-mobile-remote-access.md](../../tree/main/docs/design-mobile-remote-access.md)
+* [design-nested-repo-compat.md](../../tree/main/docs/design-nested-repo-compat.md)
+* [design-nested-repo-manual-commit.md](../../tree/main/docs/design-nested-repo-manual-commit.md)
+* [design-project-team.md](../../tree/main/docs/design-project-team.md)
+* [design-review-agent.md](../../tree/main/docs/design-review-agent.md)
+* [design-runlog-dir-migration.md](../../tree/main/docs/design-runlog-dir-migration.md)
+* [design-task-claims.md](../../tree/main/docs/design-task-claims.md)
+* [roadmap.md](../../tree/main/docs/roadmap.md)
