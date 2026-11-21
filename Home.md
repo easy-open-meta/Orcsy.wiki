@@ -1,7 +1,7 @@
 Welcome to the Orcsy wiki!
 
 Design Documentation:
-* [design-task-subagents.md](../Orcsy/tree/main/docs/design-task-subagents.md)
+* [design-task-subagents.md](../tree/main/docs/design-task-subagents.md)
 * [design-team-memory-phase1.md](../../tree/main/docs/design-team-memory-phase1.md)
 * [plan-v1-trusted-pipeline.md](../../tree/main/docs/plan-v1-trusted-pipeline.md)
 * [api.md](../../tree/main/docs/api.md)
