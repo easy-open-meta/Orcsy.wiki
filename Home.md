@@ -19,4 +19,6 @@ Design Documentation:
 * [design-review-agent.md](../../tree/main/docs/design-review-agent.md)
 * [design-runlog-dir-migration.md](../tree/main/docs/design-runlog-dir-migration.md)
 * [design-task-claims.md](../tree/main/docs/design-task-claims.md)
+* [design-task-comments-approval.md](../tree/main/docs/design-task-comments-approval.md)
+* [design-project-chat.md](../tree/main/docs/design-project-chat.md)
 * [roadmap.md](../tree/main/docs/roadmap.md)
