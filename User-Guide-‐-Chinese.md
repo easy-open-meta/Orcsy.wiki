@@ -1,13 +1,2018 @@
-<html>
-<body>
-<!--StartFragment--><!DOCTYPE html><h1 cid="n0" mdtype="heading" class="md-end-block md-heading md-focus" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.875em; margin-top: 2em; margin-bottom: 0.5em; font-weight: normal; line-height: 1.3em; border-bottom: 1px solid rgb(197, 197, 197); padding-bottom: 0.8125em; border-top-color: rgb(197, 197, 197); border-right-color: rgb(197, 197, 197); border-left-color: rgb(197, 197, 197); position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain md-expand" style="box-sizing: border-box;">Orcsy 用户指南</span></h1><p cid="n2" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="link" class="md-meta-i-c md-link" style="box-sizing: border-box;"><a href="user-guide.md" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">English</span></a></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;"> | 简体中文</span></p><blockquote cid="n3" mdtype="blockquote" style="box-sizing: border-box; margin: 1rem 0px 1.5em 2em; quotes: none; font-style: italic; border-left: 5px solid rgb(186, 186, 186); padding-left: 1em; border-top-color: rgb(186, 186, 186); border-right-color: rgb(186, 186, 186); border-bottom-color: rgb(186, 186, 186); color: rgb(101, 101, 101); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><p cid="n4" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 0px; margin-bottom: 1.5em; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">面向第一次接触 Orcsy 的普通使用者：不需要懂编程，也能完成安装、接入项目、创建任务，并看懂看板上的每一条信息。</span></p><p cid="n5" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">适用版本：</span><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">0.40.0</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">　|　默认看板地址：</span><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="url" class="md-link md-pair-s" spellcheck="false" style="box-sizing: border-box; word-break: break-all;"><a href="http://127.0.0.1:5116/" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;">http://127.0.0.1:5116</a></span></strong></span></p><p cid="n6" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 0px; white-space: pre-wrap;"><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">一句话：把积压的任务交给 AI 开发小组，最终提交仍由你确认。</span></strong></span></p></blockquote><div tabindex="-1" cid="n7" mdtype="hr" class="md-hr md-end-block" style="box-sizing: border-box; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><hr style="box-sizing: content-box; height: 0px; margin-top: 20px; margin-bottom: 20px; border-width: medium medium 1px; border-style: none none solid; border-color: rgb(197, 197, 197); border-image: initial;"></div><h2 cid="n8" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: bold; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">目录</span></h2><ol class="ol-list" start="" cid="n9" mdtype="list" style="box-sizing: border-box; list-style: none; margin: 0px 0px 1.5em 1.5em; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="md-list-item" cid="n10" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n11" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="link" class="md-meta-i-c  md-link" style="box-sizing: border-box;"><a class="md-inner-link" href="#1-%E5%85%88%E7%9C%8B%E8%BF%99%E9%87%8C5-%E5%88%86%E9%92%9F%E8%B7%91%E9%80%9A%E7%AC%AC%E4%B8%80%E4%B8%AA%E4%BB%BB%E5%8A%A1" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">先看这里：5 分钟跑通第一个任务</span></a></span></p></li><li class="md-list-item" cid="n12" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n13" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="link" class="md-meta-i-c  md-link" style="box-sizing: border-box;"><a class="md-inner-link" href="#2-orcsy-%E6%98%AF%E4%BB%80%E4%B9%88%E8%83%BD%E5%B8%AE%E4%BD%A0%E5%81%9A%E4%BB%80%E4%B9%88" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">Orcsy 是什么，能帮你做什么</span></a></span></p></li><li class="md-list-item" cid="n14" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n15" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="link" class="md-meta-i-c  md-link" style="box-sizing: border-box;"><a class="md-inner-link" href="#3-%E4%B8%89%E4%B8%AA%E6%A0%B8%E5%BF%83%E6%A6%82%E5%BF%B5%E7%94%A8%E5%A4%A7%E7%99%BD%E8%AF%9D%E8%A7%A3%E9%87%8A" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">三个核心概念，用大白话解释</span></a></span></p></li><li class="md-list-item" cid="n16" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n17" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="link" class="md-meta-i-c  md-link" style="box-sizing: border-box;"><a class="md-inner-link" href="#4-%E5%AE%89%E8%A3%85%E9%83%A8%E7%BD%B2%E9%80%89%E4%B8%80%E7%A7%8D%E9%80%82%E5%90%88%E4%BD%A0%E7%9A%84%E6%96%B9%E5%BC%8F" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">安装部署：选一种适合你的方式</span></a></span></p></li><li class="md-list-item" cid="n18" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n19" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="link" class="md-meta-i-c  md-link" style="box-sizing: border-box;"><a class="md-inner-link" href="#5-%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%90%AF%E5%8A%A8%E6%8A%8A%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A5%E4%B8%8A" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">第一次启动：把大模型接上</span></a></span></p></li><li class="md-list-item" cid="n20" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n21" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="link" class="md-meta-i-c  md-link" style="box-sizing: border-box;"><a class="md-inner-link" href="#6-%E6%8E%A5%E5%85%A5%E4%BD%A0%E7%9A%84%E7%AC%AC%E4%B8%80%E4%B8%AA%E9%A1%B9%E7%9B%AE" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">接入你的第一个项目</span></a></span></p></li><li class="md-list-item" cid="n22" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n23" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="link" class="md-meta-i-c  md-link" style="box-sizing: border-box;"><a class="md-inner-link" href="#7-%E5%88%9B%E5%BB%BA%E5%92%8C%E7%AE%A1%E7%90%86%E4%BB%BB%E5%8A%A1" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">创建和管理任务</span></a></span></p></li><li class="md-list-item" cid="n24" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n25" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="link" class="md-meta-i-c  md-link" style="box-sizing: border-box;"><a class="md-inner-link" href="#8-%E8%AE%A9-orcsy-%E5%BC%80%E5%A7%8B%E5%B7%A5%E4%BD%9C" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">让 Orcsy 开始工作</span></a></span></p></li><li class="md-list-item" cid="n26" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n27" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="link" class="md-meta-i-c  md-link" style="box-sizing: border-box;"><a class="md-inner-link" href="#9-%E7%9C%8B%E6%9D%BF%E5%8A%9F%E8%83%BD%E5%9C%B0%E5%9B%BE%E6%AF%8F%E4%B8%AA%E6%8C%89%E9%92%AE%E6%98%AF%E5%B9%B2%E4%BB%80%E4%B9%88%E7%9A%84" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">看板功能地图：每个按钮是干什么的</span></a></span></p></li></ol><blockquote cid="n28" mdtype="blockquote" style="box-sizing: border-box; margin: 1rem 0px 1.5em 2em; quotes: none; font-style: italic; border-left: 5px solid rgb(186, 186, 186); padding-left: 1em; border-top-color: rgb(186, 186, 186); border-right-color: rgb(186, 186, 186); border-bottom-color: rgb(186, 186, 186); color: rgb(101, 101, 101); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><p cid="n30" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 0px; margin-bottom: 0px; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">首次安装后打开看板会自动弹出 </span><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">7 步使用引导动画</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">，带你走完 建项目 → 加任务 → 扫描 → 人工把关 → 手机远程 的完整流程；顶栏「?」或抽屉「使用引导」可随时重看。</span></p></blockquote><ol class="ol-list" start="10" cid="n29" mdtype="list" style="box-sizing: border-box; list-style: none; margin: 0px 0px 1.5em 1.5em; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="md-list-item" cid="n31" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n32" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="link" class="md-meta-i-c  md-link" style="box-sizing: border-box;"><a class="md-inner-link" href="#10-%E8%BF%9B%E9%98%B6%E5%8A%9F%E8%83%BD%E5%AE%A1%E6%89%B9%E6%8A%80%E8%83%BDissues%E9%95%9C%E5%83%8F%E6%BA%90" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">进阶功能：审批、技能、Issues、镜像源</span></a></span></p></li><li class="md-list-item" cid="n33" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n34" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="link" class="md-meta-i-c  md-link" style="box-sizing: border-box;"><a class="md-inner-link" href="#11-%E6%95%B0%E6%8D%AE%E5%A4%87%E4%BB%BD%E4%B8%8E%E8%BF%81%E7%A7%BB" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">数据、备份与迁移</span></a></span></p></li><li class="md-list-item" cid="n35" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n36" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="link" class="md-meta-i-c  md-link" style="box-sizing: border-box;"><a class="md-inner-link" href="#12-%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E4%B8%8E%E6%8E%92%E6%9F%A5" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">常见问题与排查</span></a></span></p></li><li class="md-list-item" cid="n37" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n38" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="link" class="md-meta-i-c  md-link" style="box-sizing: border-box;"><a class="md-inner-link" href="#13-%E6%9C%AF%E8%AF%AD%E8%A1%A8" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">术语表</span></a></span></p></li><li class="md-list-item" cid="n39" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n40" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="link" class="md-meta-i-c  md-link" style="box-sizing: border-box;"><a class="md-inner-link" href="#14-%E9%99%84%E5%BD%95%E4%BB%BB%E5%8A%A1%E6%A8%A1%E6%9D%BF%E4%B8%8E%E5%91%BD%E4%BB%A4%E9%80%9F%E6%9F%A5" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">附录：任务模板与命令速查</span></a></span></p></li></ol><div tabindex="-1" cid="n41" mdtype="hr" class="md-hr md-end-block" style="box-sizing: border-box; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><hr style="box-sizing: content-box; height: 0px; margin-top: 20px; margin-bottom: 20px; border-width: medium medium 1px; border-style: none none solid; border-color: rgb(197, 197, 197); border-image: initial;"></div><h2 cid="n42" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: bold; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">1. 先看这里：5 分钟跑通第一个任务</span></h2><p cid="n43" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">如果你已经装好 Orcsy，只想马上试一次，按下面五步走：</span></p><ol class="ol-list" start="" cid="n44" mdtype="list" style="box-sizing: border-box; list-style: none; margin: 0.5em 0px 1.5em 1.5em; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="md-list-item" cid="n45" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n46" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">打开看板</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">：双击桌面上的 </span><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">Orcsy</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;"> 图标（开始菜单里也叫 Orcsy），或访问 </span><span md-inline="autolink" class="md-link" spellcheck="false" style="box-sizing: border-box;"><a href="http://127.0.0.1:5116/" class="md-url" style="box-sizing: border-box; cursor: pointer; text-decoration: underline; color: rgb(6, 85, 136); word-break: break-all; -webkit-user-drag: none;">http://127.0.0.1:5116</a></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">。</span></p></li><li class="md-list-item" cid="n47" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n48" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">填模型</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">：点顶部「项目与设置」→ 在「🤖 大模型接入」卡片里填 API Key、API 地址、模型名 → 点「测试连接」→ 成功后点「保存模型配置」。</span></p></li><li class="md-list-item" cid="n49" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n50" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">加项目</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">：点右上角「＋ 新建项目」→ 选一个你电脑上的项目文件夹 → 点「保存」。Orcsy 会自动在该文件夹里建 </span><span md-inline="code" spellcheck="false" class="md-pair-s" style="box-sizing: border-box;"><code style="box-sizing: border-box; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; text-align: left; vertical-align: initial; background-color: rgb(218, 218, 218); padding-left: 2px; padding-right: 2px; font-size: 0.875em; line-height: 1.71429em;">tasks/</code></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;"> 和 </span><span md-inline="code" spellcheck="false" class="md-pair-s" style="box-sizing: border-box;"><code style="box-sizing: border-box; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; text-align: left; vertical-align: initial; background-color: rgb(218, 218, 218); padding-left: 2px; padding-right: 2px; font-size: 0.875em; line-height: 1.71429em;">AGENT.md</code></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">，不会动你原来的代码。</span></p></li><li class="md-list-item" cid="n51" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n52" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">加任务</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">：回到「看板」页，在项目卡片里输入一句任务标题（例如「修复登录页在 125% 缩放下错位」），选优先级，点「添加」。</span></p></li><li class="md-list-item" cid="n53" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n54" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">让它开工</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">：点顶部「▶ 立即扫描」。任务状态会从「待办」变成「执行中」，跑完后变成「已完成」或「受阻」。完成后项目里会多出一条 Git 提交（如果项目是 Git 仓库）。</span></p></li></ol><blockquote cid="n55" mdtype="blockquote" style="box-sizing: border-box; margin: 1rem 0px 1.5em 2em; quotes: none; font-style: italic; border-left: 5px solid rgb(186, 186, 186); padding-left: 1em; border-top-color: rgb(186, 186, 186); border-right-color: rgb(186, 186, 186); border-bottom-color: rgb(186, 186, 186); color: rgb(101, 101, 101); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><p cid="n56" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 0px; margin-bottom: 0px; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">💡 第一次使用建议先拿一个</span><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">测试项目</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">或</span><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">副本</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">练手。Orcsy 会真实修改文件、真实执行命令。如果项目是 Git 仓库，改动会先在临时工作副本里完成，成功后再合并回项目；非 Git 项目则直接在项目目录里修改。</span></p></blockquote><div tabindex="-1" cid="n57" mdtype="hr" class="md-hr md-end-block" style="box-sizing: border-box; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><hr style="box-sizing: content-box; height: 0px; margin-top: 20px; margin-bottom: 20px; border-width: medium medium 1px; border-style: none none solid; border-color: rgb(197, 197, 197); border-image: initial;"></div><h2 cid="n58" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: bold; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">2. Orcsy 是什么，能帮你做什么</span></h2><h3 cid="n59" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: normal; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">2.1 一句话说明</span></h3><p cid="n60" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">Orcsy 是一个「把任务写下来（或从 Issue 导入），就自动帮你做」的工具。</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;"> 你可以用一个 Markdown 文件描述要做什么，也可以把 GitHub / Gitee / GitLab / Gitea 上的 open Issue 自动导入成任务；Orcsy 会定时检查任务清单，把任务交给 AI 助手，让它在你的项目里读代码、改文件、跑测试；完成后先由</span><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">另一个模型独立审查</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">，改动落到工作区</span><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">等你确认提交</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">——每一步都留有运行台账，随时可回放追溯。</span></p><p cid="n61" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">可以把它想象成：</span></p><ul class="ul-list" cid="n62" mdtype="list" data-mark="-" style="box-sizing: border-box; list-style: none; margin: 0.5em 0px 1.5em 1.5em; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="md-list-item" cid="n63" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n64" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">你是「产品经理」，负责写清楚要做什么、做到什么程度算完成；</span></p></li><li class="md-list-item" cid="n65" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n66" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">Orcsy 是「项目经理 + 安全员」，负责排优先级、安排谁来做、盯着进度，并在关键节点把关；</span></p></li><li class="md-list-item" cid="n67" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n68" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">大模型（AI）是「执行工程师」，负责真正动手改代码；</span></p></li><li class="md-list-item" cid="n69" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n70" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">独立审查 Agent 是「验收员」，用另一个模型复核成果，防止「自己审自己」；</span></p></li><li class="md-list-item" cid="n71" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n72" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">看板是「办公室大屏」，随时能看到谁在做什么、做到哪一步。</span></p></li></ul><h3 cid="n73" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: normal; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">2.2 它适合做什么</span></h3><ul class="ul-list" cid="n74" mdtype="list" data-mark="-" style="box-sizing: border-box; list-style: none; margin: 0.5em 0px 1.5em 1.5em; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="md-list-item" cid="n75" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n76" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">有明确验收标准的开发任务：修 Bug、加小功能、补测试、改文案、重构一小块代码；</span></p></li><li class="md-list-item" cid="n77" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n78" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">需要重复执行的维护工作：依赖升级后跑测试、批量修改配置、生成文档；</span></p></li><li class="md-list-item" cid="n79" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n80" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">把 GitHub / Gitee / GitLab / Gitea 上的 Issue 自动变成开发任务；</span></p></li><li class="md-list-item" cid="n81" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n82" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">多个项目排队执行，或者多个项目并行执行；</span></p></li><li class="md-list-item" cid="n83" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n84" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">晚上或周末无人值守地推进任务。</span></p></li></ul><h3 cid="n85" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: normal; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">2.3 它不适合做什么</span></h3><ul class="ul-list" cid="n86" mdtype="list" data-mark="-" style="box-sizing: border-box; list-style: none; margin: 0.5em 0px 1.5em 1.5em; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="md-list-item" cid="n87" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n88" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">需求本身很模糊，连你自己都说不清「做成什么样算完成」；</span></p></li><li class="md-list-item" cid="n89" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n90" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">需要大量产品决策、UI 审美判断、数据库结构大改的任务；</span></p></li><li class="md-list-item" cid="n91" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n92" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">需要访问生产数据库、第三方后台、密钥管理系统，但你没有把权限交给它；</span></p></li><li class="md-list-item" cid="n93" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n94" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">需要「一键上线」「自动发布到应用商店」这类高风险操作（Orcsy 不负责部署上线，只负责改代码和提交）。</span></p></li></ul><h3 cid="n95" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: normal; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">2.4 使用它需要会编程吗</span></h3><p cid="n96" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">不需要你会写代码，但需要你能做到下面几件事：</span></strong></span></p><ul class="ul-list" cid="n97" mdtype="list" data-mark="-" style="box-sizing: border-box; list-style: none; margin: 0.5em 0px 1.5em 1.5em; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="md-list-item" cid="n98" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n99" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">会安装 Windows 软件、会解压文件；</span></p></li><li class="md-list-item" cid="n100" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n101" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">会申请一个大模型 API Key（各家平台的网页操作）；</span></p></li><li class="md-list-item" cid="n102" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n103" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">能用一两句话把任务说清楚，最好写上「验收标准」；</span></p></li><li class="md-list-item" cid="n104" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n105" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">知道自己的项目文件夹在哪里；</span></p></li><li class="md-list-item" cid="n106" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n107" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">出问题时愿意看一眼「运行日志」里的中文提示。</span></p></li></ul><p cid="n108" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">如果你完全不想碰命令行，</span><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">优先使用 Windows 安装包</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">，其余步骤都在浏览器里点鼠标完成。</span></p><div tabindex="-1" cid="n109" mdtype="hr" class="md-hr md-end-block" style="box-sizing: border-box; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><hr style="box-sizing: content-box; height: 0px; margin-top: 20px; margin-bottom: 20px; border-width: medium medium 1px; border-style: none none solid; border-color: rgb(197, 197, 197); border-image: initial;"></div><h2 cid="n110" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: bold; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">3. 三个核心概念，用大白话解释</span></h2><h3 cid="n111" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: normal; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">3.1 项目（Project）</span></h3><p cid="n112" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">一个「项目」就是你的一个代码文件夹，例如 </span><span md-inline="code" spellcheck="false" class="md-pair-s" style="box-sizing: border-box;"><code style="box-sizing: border-box; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; text-align: left; vertical-align: initial; background-color: rgb(218, 218, 218); padding-left: 2px; padding-right: 2px; font-size: 0.875em; line-height: 1.71429em;">D:\Repos\my-app</code></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">。</span></p><p cid="n113" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">Orcsy 只在这个文件夹里做两件事：</span></p><ol class="ol-list" start="" cid="n114" mdtype="list" style="box-sizing: border-box; list-style: none; margin: 0.5em 0px 1.5em 1.5em; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="md-list-item" cid="n115" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n116" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">创建（如果还没有）</span><span md-inline="code" spellcheck="false" class="md-pair-s" style="box-sizing: border-box;"><code style="box-sizing: border-box; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; text-align: left; vertical-align: initial; background-color: rgb(218, 218, 218); padding-left: 2px; padding-right: 2px; font-size: 0.875em; line-height: 1.71429em;">tasks/</code></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;"> 文件夹，用来放任务；</span></p></li><li class="md-list-item" cid="n117" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n118" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">创建（如果还没有）</span><span md-inline="code" spellcheck="false" class="md-pair-s" style="box-sizing: border-box;"><code style="box-sizing: border-box; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; text-align: left; vertical-align: initial; background-color: rgb(218, 218, 218); padding-left: 2px; padding-right: 2px; font-size: 0.875em; line-height: 1.71429em;">AGENT.md</code></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;"> 文件，用来告诉 AI「这个项目有什么规矩」。</span></p></li></ol><p cid="n119" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">它</span><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">不会</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">动你项目里的其它文件结构，也不会把配置、日志、技能写进项目目录。</span></p><h3 cid="n120" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: normal; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">3.2 任务（Task）</span></h3><p cid="n121" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">一个任务就是一个 Markdown 文件（</span><span md-inline="code" spellcheck="false" class="md-pair-s" style="box-sizing: border-box;"><code style="box-sizing: border-box; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; text-align: left; vertical-align: initial; background-color: rgb(218, 218, 218); padding-left: 2px; padding-right: 2px; font-size: 0.875em; line-height: 1.71429em;">.md</code></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">），放在项目的 </span><span md-inline="code" spellcheck="false" class="md-pair-s" style="box-sizing: border-box;"><code style="box-sizing: border-box; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; text-align: left; vertical-align: initial; background-color: rgb(218, 218, 218); padding-left: 2px; padding-right: 2px; font-size: 0.875em; line-height: 1.71429em;">tasks/</code></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;"> 目录里。</span></p><p cid="n122" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">文件名就是任务 ID，例如 </span><span md-inline="code" spellcheck="false" class="md-pair-s" style="box-sizing: border-box;"><code style="box-sizing: border-box; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; text-align: left; vertical-align: initial; background-color: rgb(218, 218, 218); padding-left: 2px; padding-right: 2px; font-size: 0.875em; line-height: 1.71429em;">P1-修复登录页崩溃.md</code></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">。文件开头有一段「元信息」（标题、优先级、状态），下面是你写的需求、现象、验收标准。</span></p><p cid="n123" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">你可以：</span></p><ul class="ul-list" cid="n124" mdtype="list" data-mark="-" style="box-sizing: border-box; list-style: none; margin: 0.5em 0px 1.5em 1.5em; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="md-list-item" cid="n125" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n126" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">在看板上点鼠标创建任务；</span></p></li><li class="md-list-item" cid="n127" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n128" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">直接往 </span><span md-inline="code" spellcheck="false" class="md-pair-s" style="box-sizing: border-box;"><code style="box-sizing: border-box; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; text-align: left; vertical-align: initial; background-color: rgb(218, 218, 218); padding-left: 2px; padding-right: 2px; font-size: 0.875em; line-height: 1.71429em;">tasks/</code></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;"> 文件夹里拖一个 </span><span md-inline="code" spellcheck="false" class="md-pair-s" style="box-sizing: border-box;"><code style="box-sizing: border-box; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; text-align: left; vertical-align: initial; background-color: rgb(218, 218, 218); padding-left: 2px; padding-right: 2px; font-size: 0.875em; line-height: 1.71429em;">.md</code></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;"> 文件；</span></p></li><li class="md-list-item" cid="n129" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n130" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">用文本编辑器打开任务文件修改；</span></p></li><li class="md-list-item" cid="n131" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: disc; list-style-position: outside;"><p cid="n132" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">在项目设置里绑定远程仓库（GitHub / Gitee / GitLab / Gitea），把 open Issue 一键或定时导入任务队列（详见 </span><span md-inline="link" class="md-meta-i-c  md-link" style="box-sizing: border-box;"><a class="md-inner-link" href="#104-issues-%E8%87%AA%E5%8A%A8%E5%AF%BC%E5%85%A5" style="box-sizing: border-box; cursor: pointer; text-decoration: none; color: rgb(6, 85, 136); -webkit-user-drag: none;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">10.4 Issues 自动导入</span></a></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">）。</span></p></li></ul><p cid="n133" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">前三种方式效果一样，因为看板改的就是这些文件；Issue 导入后同样落成 </span><span md-inline="code" spellcheck="false" class="md-pair-s" style="box-sizing: border-box;"><code style="box-sizing: border-box; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; text-align: left; vertical-align: initial; background-color: rgb(218, 218, 218); padding-left: 2px; padding-right: 2px; font-size: 0.875em; line-height: 1.71429em;">tasks/</code></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;"> 里的 Markdown 任务文件，可以继续编辑。</span></p><h3 cid="n134" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: normal; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">3.3 Agent（AI 助手）</span></h3><p cid="n135" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">每个项目有自己专属的 Agent。它不是一个常驻的机器人，而是「每次领到一个任务，就临时开工」的执行者。</span></p><p cid="n136" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">它工作时会：</span></p><ol class="ol-list" start="" cid="n137" mdtype="list" style="box-sizing: border-box; list-style: none; margin: 0.5em 0px 1.5em 1.5em; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="md-list-item" cid="n138" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n139" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">读项目的 </span><span md-inline="code" spellcheck="false" class="md-pair-s" style="box-sizing: border-box;"><code style="box-sizing: border-box; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; text-align: left; vertical-align: initial; background-color: rgb(218, 218, 218); padding-left: 2px; padding-right: 2px; font-size: 0.875em; line-height: 1.71429em;">AGENT.md</code></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">，了解技术栈、运行命令、代码规范；</span></p></li><li class="md-list-item" cid="n140" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n141" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">读任务文件，理解要做什么；</span></p></li><li class="md-list-item" cid="n142" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n143" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">如果项目是 Git 仓库，在项目里创建一个</span><span md-inline="strong" class="md-pair-s " style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">临时工作副本</span></strong></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">（git worktree），所有修改都先发生在这里；非 Git 项目则直接在项目目录里修改；</span></p></li><li class="md-list-item" cid="n144" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n145" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">读文件、改文件、跑测试、跑构建；</span></p></li><li class="md-list-item" cid="n146" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n147" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">完成后报告结果，由 Orcsy 统一提交、合并回主分支；</span></p></li><li class="md-list-item" cid="n148" mdtype="list_item" style="box-sizing: border-box; margin: 0px; position: relative; list-style-type: decimal; list-style-position: outside;"><p cid="n149" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 1; margin: 0px 0px 0.5rem; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">把结果写回任务文件，并把完成的任务归档到 </span><span md-inline="code" spellcheck="false" class="md-pair-s" style="box-sizing: border-box;"><code style="box-sizing: border-box; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; text-align: left; vertical-align: initial; background-color: rgb(218, 218, 218); padding-left: 2px; padding-right: 2px; font-size: 0.875em; line-height: 1.71429em;">tasks/done/</code></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">。</span></p></li></ol><blockquote cid="n150" mdtype="blockquote" style="box-sizing: border-box; margin: 1rem 0px 1.5em 2em; quotes: none; font-style: italic; border-left: 5px solid rgb(186, 186, 186); padding-left: 1em; border-top-color: rgb(186, 186, 186); border-right-color: rgb(186, 186, 186); border-bottom-color: rgb(186, 186, 186); color: rgb(101, 101, 101); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><p cid="n151" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 0px; margin-bottom: 0px; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">💡 为什么要用临时副本？因为 AI 也会犯错。Git 项目里所有改动先在副本里做，确认没问题再合并；如果任务受阻，副本会被丢弃，你的主工作区不会被弄脏。非 Git 项目没有这层保护，首次使用更建议先备份或在副本上练习。</span></p></blockquote><div tabindex="-1" cid="n152" mdtype="hr" class="md-hr md-end-block" style="box-sizing: border-box; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><hr style="box-sizing: content-box; height: 0px; margin-top: 20px; margin-bottom: 20px; border-width: medium medium 1px; border-style: none none solid; border-color: rgb(197, 197, 197); border-image: initial;"></div><h2 cid="n153" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: bold; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">4. 安装部署：选一种适合你的方式</span></h2><h3 cid="n154" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: normal; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">4.1 先选方式</span></h3><figure class="md-table-fig table-figure" cid="n155" mdtype="table" style="box-sizing: border-box; margin: 1.2em 0px; overflow-x: auto; max-width: calc(100% + 16px); padding: 0px; cursor: default; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
-你的情况 | 推荐方式 | 难度 | 需要什么
--- | -- | -- | --
-Windows 个人电脑，想最省事 | Windows 安装包 | ★☆☆ | 一个 API Key
-想查看/修改源码，或参与开发 | 源码运行 | ★★★ | 会一点命令行，装 uv
-服务器、NAS，不想装运行环境 | Docker Compose | ★★☆ | 会 Docker 基本操作
-Linux 服务器，想开机常驻 | Linux systemd | ★★★ | root 权限，会一点 Linux
+# Orcsy 用户指南
 
-</figure><div tabindex="-1" cid="n2199" mdtype="hr" class="md-hr md-end-block" style="box-sizing: border-box; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><hr style="box-sizing: content-box; height: 0px; margin-top: 20px; margin-bottom: 20px; border-width: medium medium 1px; border-style: none none solid; border-color: rgb(197, 197, 197); border-image: initial;"></div><h2 cid="n2200" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: bold; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">14. 附录：任务模板与命令速查</span></h2><h3 cid="n2201" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: normal; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">14.1 通用任务模板</span></h3><pre class="md-fences mock-cm md-end-block" spellcheck="false" lang="markdown" cid="n2202" mdtype="fences" style="box-sizing: border-box; overflow: visible; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; font-size: 0.9rem; line-height: 1.71429em; position: relative; display: block; break-inside: avoid; text-align: left; white-space: pre; background-image: inherit; background-position: inherit; background-size: inherit; background-repeat: inherit; background-attachment: inherit; background-origin: inherit; background-clip: inherit; background-color: rgb(218, 218, 218); margin-bottom: 3em; margin-left: 2em; padding-left: 1ch; padding-right: 1ch; color: rgb(31, 9, 9); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">---<br style="box-sizing: border-box;">title: 一句话说明要做什么<br style="box-sizing: border-box;">priority: P2<br style="box-sizing: border-box;">status: open<br style="box-sizing: border-box;">labels: [bug]<br style="box-sizing: border-box;">assignee:<br style="box-sizing: border-box;">---<br style="box-sizing: border-box;"><br style="box-sizing: border-box;">## 背景 / 现象<br style="box-sizing: border-box;"><br style="box-sizing: border-box;">现在是什么情况？哪里不对？<br style="box-sizing: border-box;"><br style="box-sizing: border-box;">## 复现步骤（Bug 必填）<br style="box-sizing: border-box;"><br style="box-sizing: border-box;">1. …<br style="box-sizing: border-box;">2. …<br style="box-sizing: border-box;">3. …<br style="box-sizing: border-box;"><br style="box-sizing: border-box;">## 期望结果<br style="box-sizing: border-box;"><br style="box-sizing: border-box;">做成什么样算完成？<br style="box-sizing: border-box;"><br style="box-sizing: border-box;">## 验收标准<br style="box-sizing: border-box;"><br style="box-sizing: border-box;">- [ ] …<br style="box-sizing: border-box;">- [ ] …<br style="box-sizing: border-box;"><br style="box-sizing: border-box;">## 约束<br style="box-sizing: border-box;"><br style="box-sizing: border-box;">- 只改哪些文件/模块；<br style="box-sizing: border-box;">- 不要改哪些东西；<br style="box-sizing: border-box;">- 必须通过哪个测试/构建命令。</pre><h3 cid="n2203" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: normal; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">14.2 常用命令速查</span></h3><pre class="md-fences mock-cm md-end-block" spellcheck="false" lang="bash" cid="n2204" mdtype="fences" style="box-sizing: border-box; overflow: visible; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; font-size: 0.9rem; line-height: 1.71429em; position: relative; display: block; break-inside: avoid; text-align: left; white-space: pre; background-image: inherit; background-position: inherit; background-size: inherit; background-repeat: inherit; background-attachment: inherit; background-origin: inherit; background-clip: inherit; background-color: rgb(218, 218, 218); margin-bottom: 3em; margin-left: 2em; padding-left: 1ch; padding-right: 1ch; color: rgb(31, 9, 9); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"># 初始化（源码运行）<br style="box-sizing: border-box;">uv run orcsy init --dir run<br style="box-sizing: border-box;"><br style="box-sizing: border-box;"># 校验配置与任务格式<br style="box-sizing: border-box;">uv run orcsy validate --config run/config.yaml<br style="box-sizing: border-box;"><br style="box-sizing: border-box;"># 启动看板（含定时调度）<br style="box-sizing: border-box;">uv run orcsy web --config run/config.yaml<br style="box-sizing: border-box;"><br style="box-sizing: border-box;"># 只跑一轮<br style="box-sizing: border-box;">uv run orcsy run --config run/config.yaml --once<br style="box-sizing: border-box;"><br style="box-sizing: border-box;"># 持续调度（无看板）<br style="box-sizing: border-box;">uv run orcsy run --config run/config.yaml<br style="box-sizing: border-box;"><br style="box-sizing: border-box;"># 换端口<br style="box-sizing: border-box;">uv run orcsy web --config run/config.yaml --port 8080<br style="box-sizing: border-box;"><br style="box-sizing: border-box;"># 允许局域网访问（务必设置密码）<br style="box-sizing: border-box;">uv run orcsy web --config run/config.yaml --host 0.0.0.0<br style="box-sizing: border-box;"><br style="box-sizing: border-box;"># 生成盲测评测报告与工件包<br style="box-sizing: border-box;">uv run orcsy eval --manifest eval.yaml --out report.json --export bundle/<br style="box-sizing: border-box;"><br style="box-sizing: border-box;"># Docker<br style="box-sizing: border-box;">docker compose up -d --build<br style="box-sizing: border-box;">docker compose logs -f<br style="box-sizing: border-box;">docker compose down<br style="box-sizing: border-box;"><br style="box-sizing: border-box;"># Linux systemd<br style="box-sizing: border-box;">systemctl status orcsy<br style="box-sizing: border-box;">sudo systemctl restart orcsy<br style="box-sizing: border-box;">journalctl -u orcsy -f</pre><h3 cid="n2205" mdtype="heading" class="md-end-block md-heading" style="box-sizing: border-box; white-space: pre-wrap; break-after: avoid-page; break-inside: avoid; orphans: 4; font-size: 1.3125em; margin-top: 2.28571em; margin-bottom: 0.75em; font-weight: normal; line-height: 1.15; position: relative; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">14.3 最小配置示例</span></h3><pre class="md-fences mock-cm md-end-block" spellcheck="false" lang="yaml" cid="n2206" mdtype="fences" style="box-sizing: border-box; overflow: visible; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; font-size: 0.9rem; line-height: 1.71429em; position: relative; display: block; break-inside: avoid; text-align: left; white-space: pre; background-image: inherit; background-position: inherit; background-size: inherit; background-repeat: inherit; background-attachment: inherit; background-origin: inherit; background-clip: inherit; background-color: rgb(218, 218, 218); margin-bottom: 3em; margin-left: 2em; padding-left: 1ch; padding-right: 1ch; color: rgb(31, 9, 9); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">llm:<br style="box-sizing: border-box;">  provider: openai<br style="box-sizing: border-box;">  # 首次启动自动迁移为 api_key_ref；也可直接填 secret://orcsy/llm/default<br style="box-sizing: border-box;">  api_key: "sk-你的密钥"<br style="box-sizing: border-box;">  base_url: https://api.deepseek.com/v1<br style="box-sizing: border-box;">  model: deepseek-chat<br style="box-sizing: border-box;"><br style="box-sizing: border-box;">scheduler:<br style="box-sizing: border-box;">  interval_seconds: 300<br style="box-sizing: border-box;">  max_parallel_agents: 1<br style="box-sizing: border-box;"><br style="box-sizing: border-box;">web:<br style="box-sizing: border-box;">  host: 127.0.0.1<br style="box-sizing: border-box;">  port: 5116<br style="box-sizing: border-box;">  open_browser: true<br style="box-sizing: border-box;">  auth_password: ""<br style="box-sizing: border-box;"><br style="box-sizing: border-box;">projects:<br style="box-sizing: border-box;">  - name: my-app<br style="box-sizing: border-box;">    path: D:/Repos/my-app<br style="box-sizing: border-box;">    enabled: true</pre><blockquote cid="n2207" mdtype="blockquote" style="box-sizing: border-box; margin: 1rem 0px 1.5em 2em; quotes: none; font-style: italic; border-left: 5px solid rgb(186, 186, 186); padding-left: 1em; border-top-color: rgb(186, 186, 186); border-right-color: rgb(186, 186, 186); border-bottom-color: rgb(186, 186, 186); color: rgb(101, 101, 101); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><p cid="n2208" mdtype="paragraph" class="md-end-block md-p" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 0px; margin-bottom: 0px; white-space: pre-wrap;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">更完整的配置项说明见仓库根目录的 </span><span md-inline="code" spellcheck="false" class="md-pair-s" style="box-sizing: border-box;"><code style="box-sizing: border-box; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; text-align: left; vertical-align: initial; background-color: rgb(218, 218, 218); padding-left: 2px; padding-right: 2px; font-size: 0.875em; line-height: 1.71429em;">config.example.yaml</code></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;"> 和 </span><span md-inline="code" spellcheck="false" class="md-pair-s" style="box-sizing: border-box;"><code style="box-sizing: border-box; font-family: &quot;Lucida Console&quot;, Consolas, Courier, monospace; text-align: left; vertical-align: initial; background-color: rgb(218, 218, 218); padding-left: 2px; padding-right: 2px; font-size: 0.875em; line-height: 1.71429em;">README.zh-CN.md</code></span><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">。</span></p></blockquote><div tabindex="-1" cid="n2209" mdtype="hr" class="md-hr md-end-block" style="box-sizing: border-box; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><hr style="box-sizing: content-box; height: 0px; margin-top: 20px; margin-bottom: 20px; border-width: medium medium 1px; border-style: none none solid; border-color: rgb(197, 197, 197); border-image: initial;"></div><p cid="n2210" mdtype="paragraph" class="md-end-block md-p md-focus" style="box-sizing: border-box; line-height: inherit; orphans: 4; margin-top: 1rem; margin-bottom: 1.5em; white-space: pre-wrap; color: rgb(31, 9, 9); font-family: &quot;PT Serif&quot;, &quot;Times New Roman&quot;, &quot;SF Pro&quot;, Times, serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-inline="strong" class="md-pair-s md-expand" style="box-sizing: border-box;"><strong style="box-sizing: border-box;"><span md-inline="plain" class="md-plain" style="box-sizing: border-box;">把重复劳动交给 Orcsy，把时间留给更重要的事。</span></strong></span></p><!--EndFragment-->
-</body>
-</html>
+[English](user-guide.md) | 简体中文
+
+> 面向第一次接触 Orcsy 的普通使用者：不需要懂编程，也能完成安装、接入项目、创建任务，并看懂看板上的每一条信息。
+>
+> 适用版本：**0.41.0**　|　默认看板地址：**http://127.0.0.1:5116**
+>
+> **一句话：把积压的任务交给 AI 开发小组，最终提交仍由你确认。**
+
+---
+
+## 目录
+
+1. [先看这里：5 分钟跑通第一个任务](#1-先看这里5-分钟跑通第一个任务)
+2. [Orcsy 是什么，能帮你做什么](#2-orcsy-是什么能帮你做什么)
+3. [三个核心概念，用大白话解释](#3-三个核心概念用大白话解释)
+4. [安装部署：选一种适合你的方式](#4-安装部署选一种适合你的方式)
+5. [第一次启动：把大模型接上](#5-第一次启动把大模型接上)
+6. [接入你的第一个项目](#6-接入你的第一个项目)
+7. [创建和管理任务](#7-创建和管理任务)
+8. [让 Orcsy 开始工作](#8-让-orcsy-开始工作)
+9. [看板功能地图：每个按钮是干什么的](#9-看板功能地图每个按钮是干什么的)
+
+> 首次安装后打开看板会自动弹出 **7 步使用引导动画**，带你走完 建项目 → 加任务 → 扫描 → 人工把关 → 手机远程 的完整流程；顶栏「?」或抽屉「使用引导」可随时重看。
+
+10. [进阶功能：审批、技能、Issues、镜像源](#10-进阶功能审批技能issues镜像源)
+11. [数据、备份与迁移](#11-数据备份与迁移)
+12. [常见问题与排查](#12-常见问题与排查)
+13. [术语表](#13-术语表)
+14. [附录：任务模板与命令速查](#14-附录任务模板与命令速查)
+
+---
+
+## 1. 先看这里：5 分钟跑通第一个任务
+
+如果你已经装好 Orcsy，只想马上试一次，按下面五步走：
+
+1. **打开看板**：双击桌面上的 **Orcsy** 图标（开始菜单里也叫 Orcsy），或访问 <http://127.0.0.1:5116>。
+2. **填模型**：点顶部「项目与设置」→ 在「🤖 大模型接入」卡片里填 API Key、API 地址、模型名 → 点「测试连接」→ 成功后点「保存模型配置」。
+3. **加项目**：点右上角「＋ 新建项目」→ 选一个你电脑上的项目文件夹 → 点「保存」。Orcsy 会自动在该文件夹里建 `tasks/` 和 `AGENT.md`，不会动你原来的代码。
+4. **加任务**：回到「看板」页，在项目卡片里输入一句任务标题（例如「修复登录页在 125% 缩放下错位」），选优先级，点「添加」。
+5. **让它开工**：点顶部「▶ 立即扫描」。任务状态会从「待办」变成「执行中」，跑完后变成「已完成」或「受阻」。完成后项目里会多出一条 Git 提交（如果项目是 Git 仓库）。
+
+> 💡 第一次使用建议先拿一个**测试项目**或**副本**练手。Orcsy 会真实修改文件、真实执行命令。如果项目是 Git 仓库，改动会先在临时工作副本里完成，成功后再合并回项目；非 Git 项目则直接在项目目录里修改。
+
+---
+
+## 2. Orcsy 是什么，能帮你做什么
+
+### 2.1 一句话说明
+
+**Orcsy 是一个「把任务写下来（或从 Issue 导入），就自动帮你做」的工具。** 你可以用一个 Markdown 文件描述要做什么，也可以把 GitHub / Gitee / GitLab / Gitea 上的 open Issue 自动导入成任务；Orcsy 会定时检查任务清单，把任务交给 AI 助手，让它在你的项目里读代码、改文件、跑测试；完成后先由**另一个模型独立审查**，改动落到工作区**等你确认提交**——每一步都留有运行台账，随时可回放追溯。
+
+可以把它想象成：
+
+- 你是「产品经理」，负责写清楚要做什么、做到什么程度算完成；
+- Orcsy 是「项目经理 + 安全员」，负责排优先级、安排谁来做、盯着进度，并在关键节点把关；
+- 大模型（AI）是「执行工程师」，负责真正动手改代码；
+- 独立审查 Agent 是「验收员」，用另一个模型复核成果，防止「自己审自己」；
+- 看板是「办公室大屏」，随时能看到谁在做什么、做到哪一步。
+
+### 2.2 它适合做什么
+
+- 有明确验收标准的开发任务：修 Bug、加小功能、补测试、改文案、重构一小块代码；
+- 需要重复执行的维护工作：依赖升级后跑测试、批量修改配置、生成文档；
+- 把 GitHub / Gitee / GitLab / Gitea 上的 Issue 自动变成开发任务；
+- 多个项目排队执行，或者多个项目并行执行；
+- 晚上或周末无人值守地推进任务。
+
+### 2.3 它不适合做什么
+
+- 需求本身很模糊，连你自己都说不清「做成什么样算完成」；
+- 需要大量产品决策、UI 审美判断、数据库结构大改的任务；
+- 需要访问生产数据库、第三方后台、密钥管理系统，但你没有把权限交给它；
+- 需要「一键上线」「自动发布到应用商店」这类高风险操作（Orcsy 不负责部署上线，只负责改代码和提交）。
+
+### 2.4 使用它需要会编程吗
+
+**不需要你会写代码，但需要你能做到下面几件事：**
+
+- 会安装 Windows 软件、会解压文件；
+- 会申请一个大模型 API Key（各家平台的网页操作）；
+- 能用一两句话把任务说清楚，最好写上「验收标准」；
+- 知道自己的项目文件夹在哪里；
+- 出问题时愿意看一眼「运行日志」里的中文提示。
+
+如果你完全不想碰命令行，**优先使用 Windows 安装包**，其余步骤都在浏览器里点鼠标完成。
+
+---
+
+## 3. 三个核心概念，用大白话解释
+
+### 3.1 项目（Project）
+
+一个「项目」就是你的一个代码文件夹，例如 `D:\Repos\my-app`。
+
+Orcsy 只在这个文件夹里做两件事：
+
+1. 创建（如果还没有）`tasks/` 文件夹，用来放任务；
+2. 创建（如果还没有）`AGENT.md` 文件，用来告诉 AI「这个项目有什么规矩」。
+
+它**不会**动你项目里的其它文件结构，也不会把配置、日志、技能写进项目目录。
+
+### 3.2 任务（Task）
+
+一个任务就是一个 Markdown 文件（`.md`），放在项目的 `tasks/` 目录里。
+
+文件名就是任务 ID，例如 `P1-修复登录页崩溃.md`。文件开头有一段「元信息」（标题、优先级、状态），下面是你写的需求、现象、验收标准。
+
+你可以：
+
+- 在看板上点鼠标创建任务；
+- 直接往 `tasks/` 文件夹里拖一个 `.md` 文件；
+- 用文本编辑器打开任务文件修改；
+- 在项目设置里绑定远程仓库（GitHub / Gitee / GitLab / Gitea），把 open Issue 一键或定时导入任务队列（详见 [10.4 Issues 自动导入](#104-issues-自动导入)）。
+
+前三种方式效果一样，因为看板改的就是这些文件；Issue 导入后同样落成 `tasks/` 里的 Markdown 任务文件，可以继续编辑。
+
+### 3.3 Agent（AI 助手）
+
+每个项目有自己专属的 Agent。它不是一个常驻的机器人，而是「每次领到一个任务，就临时开工」的执行者。
+
+它工作时会：
+
+1. 读项目的 `AGENT.md`，了解技术栈、运行命令、代码规范；
+2. 读任务文件，理解要做什么；
+3. 如果项目是 Git 仓库，在项目里创建一个**临时工作副本**（git worktree），所有修改都先发生在这里；非 Git 项目则直接在项目目录里修改；
+4. 读文件、改文件、跑测试、跑构建；
+5. 完成后报告结果，由 Orcsy 统一提交、合并回主分支；
+6. 把结果写回任务文件，并把完成的任务归档到 `tasks/done/`。
+
+> 💡 为什么要用临时副本？因为 AI 也会犯错。Git 项目里所有改动先在副本里做，确认没问题再合并；如果任务受阻，副本会被丢弃，你的主工作区不会被弄脏。非 Git 项目没有这层保护，首次使用更建议先备份或在副本上练习。
+
+---
+
+## 4. 安装部署：选一种适合你的方式
+
+### 4.1 先选方式
+
+| 你的情况                    | 推荐方式           | 难度 | 需要什么                |
+| --------------------------- | ------------------ | ---- | ----------------------- |
+| Windows 个人电脑，想最省事  | **Windows 安装包** | ★☆☆  | 一个 API Key            |
+| 想查看/修改源码，或参与开发 | **源码运行**       | ★★★  | 会一点命令行，装 `uv`   |
+| 服务器、NAS，不想装运行环境 | **Docker Compose** | ★★☆  | 会 Docker 基本操作      |
+| Linux 服务器，想开机常驻    | **Linux systemd**  | ★★★  | root 权限，会一点 Linux |
+
+> 对绝大多数普通用户，**选 Windows 安装包**就够了。
+
+### 4.2 方式一：Windows 安装包（推荐）
+
+#### 准备工作
+
+- Windows 10 / 11；
+- 一个大模型 API Key（例如 DeepSeek、智谱 GLM、Kimi、OpenAI、通义千问等）；
+- 一个你想交给 Orcsy 的项目文件夹；
+- 建议项目是 **Git 仓库**（不是也能用，只是不会自动提交/合并）。
+
+#### 安装步骤
+
+1. 打开项目发布页，按机器架构下载安装包：`orcsy-setup-0.41.0-windows-amd64.exe`；ARM64 机器可优先用原生 `orcsy-setup-0.41.0-windows-arm64.exe`（amd64 包也能在 ARM64 Win11 上通过仿真安装运行）。
+   - Gitee：<https://gitee.com/java-and-net/Orcsy/releases>
+   - GitHub：<https://github.com/easy-open-meta/Orcsy/releases>
+2. 双击安装包。如果 Windows 弹出「已保护你的电脑」，点「更多信息」→「仍要运行」。
+3. 按向导点「下一步」。安装位置可以保持默认 `C:\Program Files\Orcsy`，也可以改到一个**你有写权限的目录**（例如 `D:\Tools\Orcsy`）。
+   - 装在 `C:\Program Files` 下：以后自动更新时会弹一次管理员授权（UAC），点「是」即可；
+   - 装在用户可写目录：以后更新全程无弹窗，更省心。
+4. 附加任务里可以勾选「初始化示例任务」。它只会在数据目录放一份任务模板，方便你参考，不勾也不影响使用。
+5. 点「安装」，完成后程序会自动启动：
+   - 右下角任务栏出现 Orcsy 托盘图标；
+   - 浏览器自动打开看板 <http://127.0.0.1:5116>。
+6. 如果浏览器没有自动打开：右键托盘图标 →「显示主界面」，或手动访问上面的地址。
+
+#### 安装后你要知道的三件事
+
+- **数据目录**：`C:\Users\<你的用户名>\AppData\Roaming\Orcsy`
+  - `config.yaml`：配置文件（首次启动后只保留 `api_key_ref`，不存明文 Key）；
+  - `secrets.json`：仅在无 OS 凭据库的 headless/文件降级模式出现（0600 权限，**不要发给别人**）；
+  - `skills\`：技能库；
+  - `logs\`：运行日志；
+  - `logs\usage.jsonl`：用量记录。
+- **程序目录**：只放程序本体，不放你的数据。
+- **卸载**：Windows「设置 → 应用 → 已安装的应用」里找到 Orcsy 卸载；卸载时可以选择是否一并删除数据目录。
+
+> ⚠️ 第一次启动会自动生成 `config.yaml`，你**不需要手动创建**。模型密钥推荐在看板里填，保存后立即生效。
+
+### 4.3 方式二：源码运行（适合想看源码的人）
+
+前提：电脑上已安装 [uv](https://docs.astral.sh/uv/)（一个 Python 环境管理工具）。没有 Python 也没关系，`uv` 会自动准备 Python 3.11+。
+
+```bash
+# 1. 下载源码
+git clone https://gitee.com/java-and-net/Orcsy.git orcsy
+cd orcsy
+
+# 2. 安装依赖
+uv sync
+
+# 3. 生成配置和模板到 run/ 目录
+uv run orcsy init --dir run
+
+# 4. 编辑 run/config.yaml：至少填 api_key、base_url、model
+#    然后把 projects 指向你的项目（用绝对路径）
+
+# 5. 检查配置和任务格式
+uv run orcsy validate --config run/config.yaml
+
+# 6. 启动看板（同时启动定时调度，并自动打开浏览器）
+uv run orcsy web --config run/config.yaml
+```
+
+常用启动参数：
+
+| 参数             | 作用                                       |
+| ---------------- | ------------------------------------------ |
+| `--port 8080`    | 换一个看板端口                             |
+| `--host 0.0.0.0` | 允许局域网访问（**必须同时设置登录密码**） |
+| `--no-browser`   | 启动时不自动打开浏览器                     |
+| `--no-tray`      | 不显示系统托盘图标                         |
+| `--no-sched`     | 不启动定时调度，只保留手动「立即扫描」     |
+
+只想当命令行调度器、不要看板：
+
+```bash
+uv run orcsy run --config run/config.yaml          # 持续调度
+uv run orcsy run --config run/config.yaml --once   # 只跑一轮就退出（适合计划任务/cron）
+```
+
+### 4.4 方式三：Docker 部署（服务器 / NAS）
+
+前提：服务器已安装 Docker 和 Docker Compose。
+
+```bash
+# 1. 在项目根目录构建并启动
+docker compose up -d --build
+
+# 2. 第一次启动会生成 ./orcsy-data/config.yaml
+#    因为容器对外监听 0.0.0.0，必须设置登录密码，否则会拒绝启动
+#    编辑 ./orcsy-data/config.yaml，把 web.auth_password 改成强密码
+docker compose restart
+
+# 3. 浏览器打开
+#    http://<服务器IP>:5116
+```
+
+目录对应关系：
+
+| 宿主机         | 容器内      | 放什么                                 |
+| -------------- | ----------- | -------------------------------------- |
+| `./orcsy-data` | `/data`     | 配置、技能库、日志、用量记录（仅 App） |
+| `./projects`   | `/projects` | 受管项目（建议每个项目一个子目录）     |
+
+> **Runner 说明：** `docker compose up -d` 会用同一个镜像启动两个容器：`orcsy`（看板/调度/LLM/`/data`）和 `orcsy-runner`（执行 `run_command` 与可选 LSP 查询）。Runner 只挂载 `./projects`，**不挂 `/data`**，因此 Agent 命令读不到 `config.yaml` 和 API Key。用户仍然只部署一次，不需要再手工启动 Runner；Runner 不可用时 `run_command` 会明确报错（fail closed），不会静默回退本地执行。`run_command` 与 LSP 已走 Runner；`dev_server_start`（默认关闭）与外部 Harness 仍在 App 内执行，不可信项目请先保持关闭。数据挂载仍只有原来的 `./orcsy-data` 和 `./projects`，新增的 `runner-sock` 只是临时通信卷。
+
+重要规则：
+
+- 看板里新建项目时，**项目路径要填容器内路径**，例如 `/projects/my-app`，对应宿主机的 `./projects/my-app`；
+- 宿主机上的 `./projects/my-app` 需要是 Git 仓库；
+- 如果要让 Orcsy 能推送到远程仓库，需要配置 Git 凭据：
+  - HTTPS：把 token 写进远端地址；
+  - SSH：按 `docker-compose.yml` 里的注释挂载 `~/.ssh`。
+- 查看日志：`docker compose logs -f`；
+- 停止：`docker compose down`；
+- 升级：备份 `./orcsy-data`，拉取新源码后重新 `docker compose up -d --build`。
+
+#### 4.4.1 给 Agent 补齐测试与构建工具（卷挂载 / env.vars）
+
+Agent 执行测试、构建命令用的工具都在容器里找。缺什么有三种补法：
+
+**(1) 卷挂载（适合自包含工具）**——编辑 `docker-compose.yml` 的 `volumes`，把宿主机的工具目录挂进容器：
+
+```yaml
+volumes:
+  - ./orcsy-data:/data
+  - ./projects:/projects
+  - ./team-tools:/usr/local/bin/team-tools   # 自定义工具目录
+```
+
+- 执行命令时 PATH 会自动追加 `/usr/local/bin`、`/usr/local/go/bin`、`/opt/homebrew/bin` 等常见目录——把可执行文件放（或软链）到 `/usr/local/bin` 下，Agent 直接裸名调用；
+- 挂到其他位置也可以，Agent 用绝对路径调用（它能浏览容器文件系统）；
+- 适合自包含二进制：Node.js、Go 工具链、JDK、打包好的单文件测试器。
+
+**(2) env.vars 环境变量注入**——`config.yaml` 的 `env.vars`（或「设置 → 环境变量」）里配的任意键值对会注入 Agent 的全部子进程（执行命令、跑测试、构建、子代理），且优先于默认值：
+
+```yaml
+env:
+  vars:
+    JAVA_HOME: /opt/jdk
+    PATH: /opt/team-tools:/usr/local/bin:/usr/local/go/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+```
+
+注意 `PATH` 是**整体替换**（不展开 `$PATH`），写全即可；看板保存即热生效。
+
+**(3) 让 Agent 自己装（env-setup 技能）**——什么都不配，Agent 发现缺工具时会按任务自动安装：预检诊断 → 镜像源测速选源 → 安装 → PATH 修复 → 验证后继续。对主流模型很可靠。
+
+**边界提醒**：卷挂载适合**自包含二进制**；pytest 这类 **Python 包工具不能用宿主机挂载**——容器内外解释器与 site-packages 不匹配，挂了也 import 不了。Python 工具按优先级：扩展镜像（`FROM orcsy:latest` 后 `RUN pip install pytest ...`，团队标准化最干净）→ 交给 env-setup 现场装 → 在容器里手动装一次（`docker exec -it orcsy sh -c "python -m ensurepip -q; pip install -q pytest"`，容器 venv 默认无 pip 需先引导；重建容器后需重装）。
+
+### 4.5 方式四：Linux 原生部署（systemd）
+
+前提：Linux 服务器、root 权限、已安装 `git`。
+
+```bash
+# 在源码根目录执行（需要 root）
+sudo bash deploy/linux/install.sh
+
+# 安装脚本会自动：
+# - 安装 uv
+# - 创建专用用户 orcsy
+# - 把程序放到 /opt/orcsy
+# - 把数据放到 /var/lib/orcsy
+# - 把受管项目目录设为 /srv/orcsy-projects
+# - 生成随机登录密码并打印在安装输出里
+```
+
+安装完成后：
+
+1. 浏览器打开 `http://<服务器IP>:5116`；
+2. 用安装输出里的密码登录；
+3. 在「项目与设置」里填模型密钥，新建项目时路径填 `/srv/orcsy-projects/<项目名>`。
+
+常用管理命令：
+
+```bash
+systemctl status orcsy          # 看运行状态
+sudo systemctl restart orcsy    # 改完 /var/lib/orcsy/config.yaml 后重启
+journalctl -u orcsy -f          # 实时看日志
+sudo bash deploy/linux/uninstall.sh   # 卸载（数据目录默认保留）
+```
+
+如果服务器开了防火墙，记得放行 5116 端口（或你自定义的端口）。
+
+### 4.6 安装后检查清单
+
+安装完成后，逐项确认：
+
+- [ ] 浏览器能打开看板（默认 `http://127.0.0.1:5116`）；
+- [ ] 顶部能看到版本号和模型名；
+- [ ] 「项目与设置」里模型配置已保存，点「测试连接」成功；
+- [ ] 至少有一个受管项目，项目卡片显示 `git` 或 `非 git`；
+- [ ] 项目卡片没有红色「缺指引」标记；
+- [ ] 能看到「运行日志」区域；
+- [ ] 任务完成后能收到提示音/系统通知（如果开启）；人在外面时能收到邮件 / Webhook 告警（如果配置）。
+
+---
+
+## 5. 第一次启动：把大模型接上
+
+Orcsy 本身不包含 AI 能力，它需要一个「大模型服务」来干活。你需要把服务地址、模型名、密钥告诉它。
+
+### 5.1 打开设置页
+
+点顶部导航的「项目与设置」，找到第一张卡片「🤖 大模型接入」。
+
+### 5.2 逐项填写
+
+| 字段                                | 怎么填                                                       | 说明                                                         |
+| ----------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| 协议 provider                       | 大多数服务选 `openai（兼容协议）`；Claude 官方或 Anthropic 兼容服务选 `anthropic` | 选错会连不上                                                 |
+| 模型 model                          | 服务商给你的模型名，例如 `deepseek-chat`、`glm-4-plus`、`moonshot-v1-32k` | 可以先点「获取列表」再下拉选择                               |
+| API 地址 base_url                   | 服务商提供的接口地址，通常以 `/v1` 结尾                      | 见下方对照表                                                 |
+| API Key                             | 服务商控制台生成的密钥，通常以 `sk-` 开头                    | 只显示掩码；保存后写入 OS 凭据库/0600 文件，config.yaml 只留 `api_key_ref` |
+| 采样温度 temperature                | 默认 `0.2` 即可                                              | 越高越发散，写代码建议低一些                                 |
+| 最大输出 max_tokens                 | 默认 `8192` 即可                                             | 拉取模型列表后会自动跟随模型上限                             |
+| 上下文窗口 max_context_tokens       | 默认 `131072` 即可                                           | 同上，按模型规格自动填充                                     |
+| 请求超时 timeout_seconds            | 默认 `300` 秒                                                | 长任务/思考模型建议 `600`~`1800`；`-1` 表示不超时——厂商/中转卡死会一直等待，需在看板对任务点「强制停止」 |
+| 厂商故障重试次数 retry_count        | 默认 `5` 次                                                  | 429 限流、5xx、超时、网络错误时**任务保持执行中**等待重试（不含首次请求，`0` = 不重试）；达到上限才按原逻辑标受阻 |
+| 重试冷却时间 retry_cooldown_seconds | 默认 `0`                                                     | 每次重试前至少等待的秒数；`0` = 使用内置指数退避（2/4/8/15/30 秒）。限流持续较久时可设 `60`~`300` |
+| 请求侧开启模型思考                  | 默认关闭                                                     | 只有需要看模型思考过程时才开；不支持的模型不要开             |
+
+「AI 生成提交说明」的单次请求也遵循上述超时配置（含 `-1` 不超时），不会套用连接测试或模型列表查询的短请求上限。生成超时后可重试或手动填写提交说明；不会改变任务状态或工作区内容，无需重置任务为待办。
+
+执行中的任务不能直接在任务弹窗里改状态（避免状态一改就失去「强制停止」入口）；如果任务文件被删除、归档或状态被外部改走，后台看门狗会自动中止仍挂着的执行线程，调度器随即恢复。
+
+### 5.3 常见服务怎么填
+
+| 服务             | 协议      | base_url                                           | 模型名示例            |
+| ---------------- | --------- | -------------------------------------------------- | --------------------- |
+| DeepSeek         | openai    | `https://api.deepseek.com/v1`                      | `deepseek-chat`       |
+| 智谱 GLM         | openai    | `https://open.bigmodel.cn/api/paas/v4`             | `glm-4-plus`          |
+| Kimi（月之暗面） | openai    | `https://api.moonshot.cn/v1`                       | `moonshot-v1-32k`     |
+| 通义千问         | openai    | 以阿里云控制台为准（通常含 `/compatible-mode/v1`） | `qwen-plus`           |
+| OpenAI           | openai    | `https://api.openai.com/v1`                        | `gpt-4o`              |
+| Ollama（本机）   | openai    | `http://127.0.0.1:11434/v1`                        | `qwen2.5-coder:14b`   |
+| Anthropic Claude | anthropic | `https://api.anthropic.com`                        | `claude-sonnet-4-...` |
+
+> 💡 不确定模型名时，先点「获取列表」。如果服务商不支持列表接口（返回 404），直接手动输入模型名即可。
+
+### 5.4 两个按钮的用处
+
+- **获取列表**：向服务商查询可用模型，成功后「模型」框可以下拉选择，并自动填入上下文窗口和最大输出。
+- **测试连接**：发送一条极短的对话，验证「网络 + 密钥 + 模型名」是否都正确。**建议每次改完配置都点一次。**
+
+### 5.5 保存
+
+点「保存模型配置」。顶部标题下方会显示当前模型，例如：
+
+```
+v0.41.0 · 模型 deepseek-chat（openai） · 配置 C:\Users\你\AppData\Roaming\Orcsy\config.yaml
+```
+
+如果显示「未配置 api_key」，说明密钥没保存成功，回到设置页检查。
+
+---
+
+## 6. 接入你的第一个项目
+
+### 6.1 新建项目
+
+点右上角「＋ 新建项目」（或设置页「📁 受管项目」里的同名按钮）。
+
+新建或编辑项目时，进阶设置会分组并预设收起，需要时可展开；收起分组不会启用或停用其中的功能。手机上则采用单栏版面，操作按钮固定在底部。桌面和手机页面均可点击左上角的 Orcsy Logo 快速返回看板首页。
+
+按顺序填写：
+
+1. **项目名**：建议用字母、数字、连字符（也允许下划线），例如 `my-app`；不要有空格和特殊符号，且不能以符号开头。它会出现在日志和分支名里。
+2. **每轮最多任务数**：默认 `1`。意思是「每一轮扫描，这个项目最多做几个任务」。刚开始建议保持 1，稳定后再加。
+3. **项目路径**：点「选择…」选你的项目文件夹，或直接粘贴绝对路径，例如 `D:\Repos\my-app`。
+4. **任务目录**：默认 `tasks`，保持默认即可。
+5. **指引文件**：默认 `AGENT.md`，保持默认即可。
+6. **工具循环轮数上限**：默认 `40`。AI 做任务时最多「思考—操作」多少轮；填 `-1` 表示不限制（不建议新手使用）。
+7. **工作分支**：可选。留空表示在项目当前分支上工作。
+8. **命令白名单**：可选。留空使用默认白名单（python、node、npm、git、dotnet 等常见命令）。
+9. **绑定专属模型**：可选。打开后可以给这个项目单独指定模型；不填的字段自动继承全局配置。
+10. **访问权限**：默认「跟随全局」。想更安全可以选「变更前询问」。
+11. **覆盖 Agent 工具开关**：可选。默认跟随全局，不需要动。
+12. **绑定远程仓库 Issues**：可选。想让 GitHub/Gitee/GitLab/Gitea 的 Issue 自动变成任务时再打开。
+13. **技术栈 / 本地运行 / 测试**：填完路径后 Orcsy 会扫描根目录和嵌套子目录（如 `frontend/`、`backend/`、`packages/*`）自动探测并预填；支持 Node.js、Python、Rust、Go、.NET、Java/Kotlin/Android、C/C++、PHP、Ruby、Dart/Flutter、Swift、Scala、Elixir 的常见 manifest。多项目结果会带目录名前缀，你可以修改。这些内容会写进 `AGENT.md`，让 AI 少走弯路。
+14. **启用该项目**：保持打开。
+
+点「保存」。你会看到：
+
+- 项目卡片出现在「看板」页；
+- 项目文件夹里多了 `tasks/` 和 `AGENT.md`（如果原来没有）；
+- 卡片上显示项目路径、任务统计、`git` 或 `非 git` 标记。
+
+### 6.2 项目卡片上的标记
+
+| 标记            | 含义                                                         |
+| --------------- | ------------------------------------------------------------ |
+| `git`           | 项目是 Git 仓库；默认改动经审查后增量落地工作区、由你确认提交（`commit_and_merge` 开启时才自动提交/合并/推送） |
+| `非 git`        | 项目不是 Git 仓库，Agent 会直接改文件，但不会自动提交        |
+| `缺指引`        | 项目里没有 `AGENT.md`，建议点「AGENT.md」补上                |
+| `自动拉取 Nmin` | 已开启定时拉取 Issue，每 N 分钟一次                          |
+| 开关            | 项目启用/停用。停用后调度器会跳过它，配置和文件都保留        |
+
+### 6.3 什么是 AGENT.md，为什么它很重要
+
+`AGENT.md` 是这个项目的「员工手册」。AI 每次做任务前都会先读它。
+
+里面通常写：
+
+- 项目技术栈（用什么语言、框架）；
+- 怎么本地运行；
+- 怎么跑测试；
+- 代码风格和规范；
+- 哪些事情绝对不能做；
+- 什么情况下应该停下来求助（`blocked`）。
+
+新建项目时 Orcsy 会自动生成一份英文模板，并根据探测结果填入 Stack / Run / Test。你可以点项目卡片上的「AGENT.md」直接编辑，改成中文、补充项目约定都可以。
+
+> 💡 想让 AI 表现更稳定，最值得花时间的就是把 `AGENT.md` 写清楚：测试命令、代码规范、不要碰的目录、完成标准。
+
+### 6.4 项目级可选设置
+
+在项目卡片点「设置」可以修改：
+
+- 项目名、路径、任务目录、指引文件；
+- 每轮任务数、轮数上限、工作分支、命令白名单（轮数上限可填 `-1` = 不设上限，靠防死循环护栏兜底）；
+- 专属模型；
+- 访问权限；
+- 工具开关覆盖；
+- 远程仓库绑定与自动拉取间隔；
+- 启用/停用。
+
+修改项目名会同步更新绑定到该项目的技能，不会丢失。
+
+> 小提示：改完设置保存时不必等任务跑完——配置会立即生效并在下一轮调度自动应用，正在执行的任务不受影响。
+
+---
+
+## 7. 创建和管理任务
+
+任务有三种来源：在项目卡片/对话框里新建、往项目 `tasks/` 目录放 `.md` 文件，或从远程 Issues 导入（GitHub / Gitee / GitLab / Gitea，见 [10.4 Issues 自动导入](#104-issues-自动导入)）。
+
+### 7.1 最快的方式：卡片上的快速添加
+
+在「看板」页的项目卡片里：
+
+1. 在「新任务标题，回车快速添加」输入框里写一句话；
+2. 选择优先级（默认 `P2`）；
+3. 点「添加」或直接按回车。
+
+任务 ID 会自动生成，格式是 `优先级-标题`，例如 `P2-修复登录页错位`。重复时自动加 `-2`、`-3`。
+
+### 7.2 完整方式：新建任务对话框
+
+点项目卡片下方的「新建任务」，可以填写更多信息：
+
+| 字段     | 说明                                                         |
+| -------- | ------------------------------------------------------------ |
+| 任务 ID  | 留空自动生成；也可以自己起一个英文短名，例如 `fix-login-timeout` |
+| 优先级   | `P0` 最高，`P4` 最低                                         |
+| 标题     | 一句话说明要做什么                                           |
+| 标签     | 逗号分隔，例如 `bug, ui`，只用于分类和展示                   |
+| 指派     | 留空表示任意 Agent 都可以领；填写项目名则只有对应 Agent 处理 |
+| 任务描述 | Markdown 正文，写现象、复现步骤、验收标准                    |
+
+点「保存」后任务进入 `open`（待办）状态。
+
+> ⚠️ 只有「待办」状态的任务可以直接编辑。执行中、受阻、已取消、已完成的任务点开是只读查看；受阻/已取消/已完成可在详情或任务行点「重新入队」变回待办，执行中则先点「强制停止」。
+
+### 7.2.1 批量添加：逐行填写多条任务
+
+项目卡片下方点「批量添加」，对话框默认给出 3 行，每行一个任务标题和一个优先级下拉：
+
+- 在「任务标题」里填写内容，在右侧选 `P0`~`P4`；标题为空的行不会创建任务；
+- 点下方「+ 添加一行」继续加行，每行右侧 `×` 可删掉这一行；
+- 单行最多 200 字、一次最多 200 行；超长行会逐行报错，不会静默截断；
+- 「跳过重复标题」开启时，会与现有任务及本批次内重复的标题比较（可勾选把已归档任务也算上）；标题比较忽略大小写和连续空格；
+- 点「批量添加」后逐行返回结果（已创建 / 已存在 / 批内重复 / 失败），单行失败不影响其他行，成功后列表自动刷新。
+
+如果需要用脚本导入，`POST /api/task/batch-create` 也接受 `text`（每行一个标题，自动去掉 `- [ ]`、`*`、`1.` 等列表符，行首 `[P1]` / `P1:` 覆盖优先级）。
+
+### 7.2.2 导入 MD 文档：自动识别标题和正文
+
+在「批量添加」对话框点「导入 MD 文档」，一次可以选一个或多个 `.md` / `.markdown`；每个文档生成一个任务：
+
+- 标题优先取文档开头的 frontmatter `title`；没有就用第一个一级标题（`# 标题`）；再没有就用文件名；
+- 除标题外的内容会作为任务正文保存；frontmatter 里的 `priority: P1` 会自动用作优先级（无效值回落默认 `P2`）；
+- 代码块里的 `# 注释` 不会被误认成标题；
+- 单个文档最多 200 KB，一次最多 50 个、总大小不超过 400 KB；
+- 导入后每行显示「正文 · N 字」，点开可以预览或修改正文；重复/失败文档单独列出，不影响其他文档；
+- 最后点「批量添加」才真正创建任务。
+
+### 7.3 优先级怎么选
+
+| 优先级 | 什么时候用                   | 例子                         |
+| ------ | ---------------------------- | ---------------------------- |
+| `P0`   | 线上事故、阻塞所有人的问题   | 支付接口 500、程序启动即崩溃 |
+| `P1`   | 重要功能坏了，或本周必须完成 | 登录失败、核心流程报错       |
+| `P2`   | 普通需求、一般 Bug（默认）   | 加一个筛选框、修复样式错位   |
+| `P3`   | 可以排期、不着急             | 补文档、优化日志文案         |
+| `P4`   | 有空再做                     | 代码清理、体验优化           |
+
+排序规则：**先按优先级 P0 → P4；同一优先级内，按你在看板上拖拽的顺序**。受阻后重新入队的任务，下一轮会优先领取。
+
+### 7.4 任务文件长什么样
+
+用文本编辑器打开 `tasks/P2-修复登录页错位.md`，会看到：
+
+```markdown
+---
+title: 修复登录页错位
+priority: P2
+status: open
+labels: [bug, ui]
+assignee:
+requires_human_approval: true   # 可选：执行前必须你同意（见 10.28）
+---
+
+## 现象
+
+在 125% 缩放下，登录按钮溢出卡片右侧。
+
+## 复现步骤
+
+1. Windows 显示设置改为 125%；
+2. 打开登录页；
+3. 观察按钮位置。
+
+## 验收标准
+
+- [ ] 100% / 125% / 150% 缩放下布局正常
+- [ ] 不改变现有登录流程
+```
+
+你可以直接改这个文件，保存后看板下一轮刷新就会显示新内容。
+
+> 💡 任务正文里不要写密钥、密码、内部地址。任务文件会进入 Git 仓库，可能被提交。
+
+### 7.5 任务状态与生命周期
+
+```
+open（待办）
+  │  Agent 领取
+  ▼
+in_progress（执行中）
+  │
+  ├── 完成 ──▶ done（已完成）──▶ 自动移动到 tasks/done/
+  ├── 受阻 ──▶ blocked（受阻）──▶ 等你处理，可「重新入队」
+  └── 手动停止 ──▶ cancelled（已取消）──▶ 点「重新入队」变回 open 重跑
+
+（开了「任务审批门」的任务，在 Agent 领取前多一步）
+open（待办）
+  │  调度器发现需要审批
+  ▼
+awaiting_approval（待审批）──▶ 不建临时副本、不消耗 token，等你决定
+  ├── 同意 ──▶ open ──▶ 下一轮放行一次执行
+  ├── 拒绝 ──▶ blocked（受阻，原因 approval_rejected）
+  └── 超时 ──▶ 按设置转受阻 / 视为拒绝 / 仅提醒
+```
+
+| 状态                | 看板显示 | 你可以做什么                                                 |
+| ------------------- | -------- | ------------------------------------------------------------ |
+| `open`              | 待办     | 编辑、删除、拖拽排序                                         |
+| `in_progress`       | 执行中   | 查看、强制停止、标记完成（不推荐）                           |
+| `awaiting_approval` | 待审批   | 在任务详情里写意见并**同意/拒绝**；评论、`@` 成员征求意见。正文只读 |
+| `done`              | 已完成   | 查看；自动归档；可在任务详情点「重新入队」回迁重跑           |
+| `blocked`           | 受阻     | 查看原因、重新入队、删除                                     |
+| `cancelled`         | 已取消   | 查看、重新入队、删除；点「重新入队」变回待办后即可编辑重跑   |
+
+> 💡 待审批的任务排在任务列表最前面，顶部也会亮「🔔 待审批」。它**不会**被执行，所以不会花你的 token；想放行就同意，想先讨论就在评论区留言。详见 [10.28 任务审批门](#1028-任务审批门执行前人工把关)。
+
+### 7.6 任务列表上的操作
+
+| 操作                 | 在哪里                                     | 作用                                                         |
+| -------------------- | ------------------------------------------ | ------------------------------------------------------------ |
+| 点击任务行           | 看板任务列表                               | 待办任务打开编辑；其它状态只读查看                           |
+| 拖拽任务行 / ▲▼ 按钮 | 任务列表                                   | 调整同一优先级内的顺序，同时决定 Agent 领取顺序（手机上用行内 ▲▼ 触屏按钮） |
+| 勾选任务             | 任务行左侧                                 | 批量选择                                                     |
+| 全选本页             | 列表上方                                   | 选中当前页 10 个任务                                         |
+| 批量删除             | 选中后出现                                 | 删除选中的任务文件，不可恢复                                 |
+| 清空任务（N）        | 列表上方                                   | 删除该项目全部活动任务，不影响已归档                         |
+| 重新入队             | 受阻/已取消/已完成任务（任务行或只读详情） | 变回待办，下一轮优先领取；执行中请先「强制停止」，待审批任务没有这个按钮——改回待办不等于同意，请在任务详情里同意或拒绝 |
+| 标记完成             | 待办/执行中任务                            | 手动把任务标为完成，并归档到 tasks/done/（与 Agent 完成同一落点，立即出现在「已归档」列表） |
+| 强制停止             | 执行中任务                                 | 立即中止 AI 循环和正在跑的命令，丢弃临时改动，标为已取消     |
+| 删除                 | 每个任务行                                 | 删除单个任务文件                                             |
+
+> ⚠️ 「删除」「清空」「强制停止」都不可撤销。删除任务文件前建议先确认内容；Git 项目强制停止会丢弃本次任务在临时副本里的改动，非 Git 项目已改的内容会留在目录里。
+
+### 7.7 已归档任务
+
+任务完成后会自动移动到 `tasks/done/`。项目卡片底部的「已归档（N）· 点击查看详情」可以展开查看，点任务行只读查看内容。
+
+### 7.8 写好任务的 5 个技巧
+
+1. **写清楚「现在是什么样」**：报错信息、截图描述、复现步骤。
+2. **写清楚「做成什么样算完成」**：用验收标准列表，越具体越好。
+3. **限定范围**：告诉它只改哪个页面/模块，不要顺手重构整个项目。
+4. **一次只做一件事**：大任务拆成多个小任务，成功率和可审查性都更高。
+5. **提供验证方法**：例如「运行 `npm test`」「打开 `/login` 页面检查」。
+
+一个反例（太模糊）：
+
+> 优化一下登录。
+
+一个正例：
+
+> 登录页在 125% 缩放下按钮溢出卡片。请只调整登录页样式，不改登录逻辑。验收：100%/125%/150% 三种缩放下按钮完整显示，`npm run build` 通过。
+
+---
+
+## 8. 让 Orcsy 开始工作
+
+### 8.1 两种触发方式
+
+- **定时调度**：程序每隔一段时间自动扫描一次。默认 300 秒，可在设置页改（30~86400 秒）。
+- **立即扫描**：点顶部「▶ 立即扫描」，马上执行一轮。适合刚加完任务想立刻看结果。
+
+两者不会重复领取任务：同一时间一个项目只有一个 Agent 在工作。
+
+### 8.2 看板顶部状态条
+
+| 标签                     | 含义                         |
+| ------------------------ | ---------------------------- |
+| 调度空闲 / 扫描执行中…   | 当前有没有在跑扫描           |
+| 已完成周期 N             | 从启动到现在跑了多少轮       |
+| 上次扫描 刚刚 / N 分钟前 | 最近一次扫描时间             |
+| 扫描间隔 Ns              | 当前设置的间隔               |
+| 项目名：处理 N 任务      | 上一轮每个项目处理了几个任务 |
+
+### 8.3 任务执行时发生了什么
+
+1. Orcsy 扫描项目 `tasks/`，挑出 `status: open` 的任务；
+2. 按优先级和顺序领取一个；
+3. 把状态改成 `in_progress`；
+4. 如果项目是 Git 仓库，在项目下创建临时工作副本 `.worktree-arranger/`；
+5. AI 读 `AGENT.md` 和任务内容，开始读文件、改文件、跑命令；
+6. 每轮操作都会往任务文件的「## 执行进度」追加一行，进程被强杀也不丢；
+7. AI 报告完成后：
+   - 成功：系统提交、合并回主分支；配置了远端则推送；任务标 `done` 并归档；
+   - 受阻：丢弃临时副本，任务标 `blocked`，写明原因；
+   - 取消：丢弃临时副本，任务标 `cancelled`。
+
+> Git 项目才有临时副本；非 Git 项目没有这层隔离，Agent 已做的修改会留在项目目录里，受阻/取消后请自行检查或还原。
+
+### 8.4 看运行日志
+
+看板底部的「运行日志（从新到旧，点击收起）」会显示：
+
+- 每轮扫描开始/结束；
+- 每个任务的开始/结束、提交号、受阻原因；
+- 模型思考内容（如果开启）会折叠成紫色条目，点开可看。
+
+页面每 5 秒自动刷新。日志同时写入 `logs/orcsy.log`。
+
+> 💡 手机端：展开「运行日志」后同样随轮询自动刷新（收起即停、不耗流量），手动「刷新」按钮可立即拉取。
+>
+> 💡 任务详情 →「运行记录」→ 点击 run_id 可展开**全过程事件流**：每轮模型正文、思考摘要、计划调用、工具结果逐条可查。
+
+### 8.5 任务结束后
+
+- 成功：任务行变「已完成」，进入归档；项目多一条 Git 提交；
+- 受阻：任务行变「受阻」，点开可看「Agent 处理结果」里的原因；
+- 取消：任务行变「已取消」；要重跑就把任务文件里的 `status` 改回 `open`。
+
+如果开启了提醒，完成/受阻时会有提示音和托盘气泡；手动停止不会提醒。
+
+---
+
+## 9. 看板功能地图：每个按钮是干什么的
+
+### 9.1 顶部工具栏
+
+| 按钮                                    | 作用                                                         |
+| --------------------------------------- | ------------------------------------------------------------ |
+| 看板 / 项目 / 设置 / 技能 / 用量 / 评测 | 切换主页签（手机端「评测」在「更多」抽屉）                   |
+| 检查更新                                | 检查是否有新版本；有新版本时按钮变成「更新到 x.y.z」         |
+| ▶ 立即扫描                              | 立刻执行一轮调度                                             |
+| ⟳ 重启                                  | 重启程序，让配置/代码变更生效；执行中的任务会被中断并可在重启后重新入队 |
+| ＋ 新建项目                             | 打开新建项目对话框                                           |
+| ↻                                       | 手动刷新页面数据                                             |
+| ☀ / ☾ / ◐                               | 主题三态循环：深色 → 浅色 → 跟随系统（图标显示当前模式；跟随系统时手机外观变化看板实时跟随） |
+| 🔔 待审批 N                              | 有 N 个操作在等你批准（仅审批模式出现）                      |
+| 退出                                    | 开启登录密码后出现，退出登录                                 |
+
+### 9.2 看板页
+
+- 顶部状态条：调度状态、周期数、上次扫描、间隔、各项目本轮处理数；
+- 项目卡片：项目名、启停开关、git 标记、缺指引标记、审查门状态、自动拉取标记、路径、任务统计；
+- 快速添加任务；
+- 任务列表（优先级色标、状态标签、待审批标签、描述折叠、操作按钮）；
+- 分页（每页 10 个）；
+- 已归档任务；
+- 运行日志。
+
+### 9.3 项目页
+
+只显示全部受管项目卡片（每页 6 个，翻页懒加载），卡片操作与看板同款：打开文件夹、新建任务、AGENT.md、拉取 Issues、设置、移除；项目卡片上还显示审查门状态（审查开启 / 审查关闭 / 审查模型冲突）。任务列表默认收起，点「任务列表」行展开/收起（空列表也可展开查看提示），以节约卡片高度；「已归档」列表保留独立展开/收起，不受任务列表折叠影响。
+
+### 9.4 设置页
+
+左侧为「分类 → 子项」折叠菜单（点击分类展开，右侧只显示所选子项），按用途分为五组：
+
+1. **🤖 模型与团队**：大模型接入、多模型项目小组 (Team)、任务审查（Review Agent）、任务评论与 @Agent；
+2. **⏱ 运行与成本**：调度与看板（扫描间隔、并行数、看板端口、日志保留）、预算与成本、子代理并发预算（厂商在途请求限流）、熔断与恢复、审批 Provider、风险审批、Git 自动化；
+3. **🛡 数据与合规**：数据脱敏、运行台账、审计日志、备份与归档；
+4. **🛠 工具与网络**：Agent 工具与访问权限（审批模式、工具开关、命令白名单、环境变量、PATH 自动修复），以及「权限模式与环境」里的操作级风险、执行沙箱、代码图谱、重规划、事务沙盒、外部 Harness 注册表；镜像源管理与测速选源、出网白名单；
+5. **🔔 通知与应用**：提醒设置、告警通知（邮件 / Webhook）、应用（开机自启、自动检查更新、更新源、手动导入安装包）。
+
+> 🔎 设置页顶部有铺满整行的功能搜索框：输入 API Key、预算、日志、沙箱、429 等关键词，选中结果会自动跳到对应分区；工具类选项会自动切到对应 Tab，并高亮目标开关/字段约 2.6 秒。
+
+### 9.5 技能页
+
+- 查看技能库；
+- 扫描 AI 工具（ZCode / Claude Code / Codex / OpenCode 等）的用户级技能；
+- 导入本地技能目录；
+- 新建技能；
+- 编辑、启用/停用、打开文件夹、删除/移除；
+- 全选/反选/批量删除。
+
+### 9.6 用量页
+
+> 💡 「按 Agent 角色用量」表的每一行**可以点击展开**该角色的最近运行清单（任务 ID / 结果 / 轮数 / tokens）。
+
+- 总任务数、总轮数、输入 tokens、输出 tokens；
+- **闭环指标**：吞吐、取消率、审查返工率、P95 执行时长、单位合格补丁成本、缓存命中率，支持 7/14/30/90 天窗口与每日趋势（详见 10.34）；
+- 各项目用量表（任务数、轮数、输入/输出/合计、最近使用）；
+- 近 12 周热力图（颜色越深，当天消耗越多；鼠标悬停看明细）；
+- 最近 20 条任务记录（时间、项目、任务、结果、轮数、输入/输出、模型）。
+
+---
+
+## 10. 进阶功能：审批、技能、Issues、镜像源
+
+### 10.1 人工审批（访问权限模式）
+
+默认是「完全访问」，AI 做任何操作都不询问。想更安全，可以在设置页改：
+
+| 模式                           | 适合谁                     | 会询问什么                                         |
+| ------------------------------ | -------------------------- | -------------------------------------------------- |
+| `ask_on_change` 变更前询问     | 第一次用、对 AI 不放心     | 写文件、改文件、批量改、删文件、移动文件、执行命令 |
+| `autonomous` 自主模式          | 有经验、只想拦住高风险操作 | 删文件、移动文件、执行命令                         |
+| `full_access` 完全访问（默认） | 信任 AI、追求效率          | 不询问                                             |
+
+工作方式：
+
+1. AI 要做敏感操作时，任务会**挂起**（操作不执行，零副作用）；
+2. 顶部出现「🔔 待审批 N」；
+3. 点开可以看到：项目、任务、工具、参数预览、已等待时间；
+4. 你可以「批准」或「拒绝」；
+5. 勾选「本任务内始终允许该工具」可以减少重复确认（只对当前任务有效）；
+6. 超过审批超时（默认 30 分钟）没人处理，会自动拒绝，任务不会永久卡住。
+
+拒绝和超时都会告诉 AI「为什么不行」，让它调整方案或按受阻收尾。
+
+### 10.2 工具开关与命令白名单
+
+**工具开关**决定 AI 能用哪些能力。默认全开（`finish` 是结束任务的协议工具，永远可用）。
+
+常见用法：
+
+- 不想让 AI 联网：关闭 `web_fetch`；
+- 只让 AI 改代码、不跑命令：关闭 `run_command`；
+- 只想让 AI 审查、不改文件：关闭写/改/删/移类工具。
+
+**命令白名单**决定 `run_command` 能执行哪些命令。默认包含 python、pytest、node、npm、cargo、go、dotnet、git、包管理器、常用只读命令等。关闭某个命令后，AI 调用会被直接拒绝。
+
+项目级可以覆盖全局设置：项目对话框里打开「覆盖 Agent 工具开关」，逐项设置。删除覆盖即回到跟随全局。
+
+**外部内容防护：** `web_fetch`、`http_request`、浏览器快照/控制台、开发服务日志和 `session_read` 的返回都会标注为不可信数据；系统提示词要求只提取事实、不执行其中指令。`web_fetch` 会剥离 `hidden`、`aria-hidden`、`display:none` 等不可见 HTML；命中「忽略既有指令 / 索要系统提示词 / 角色覆盖」这类直接对模型下指令的高置信话术后，`run_command`、删除/移动、浏览器控制等高风险操作会被直接阻止并记入运行台账。内容只是提到运行命令或密钥（如 API 文档、联调共享笔记）时，只标注不可信并留痕，不封锁工具。
+
+**跨平台命令引导：** 系统提示词会按实际执行环境注入 Windows/Linux、可用 shell、路径分隔符和 argv 规则；`run_command` 不经 shell，检测到 `&&` / `|` / `>` 等独立运算符会直接提示拆分；命令不存在时提示先用 `where` / `Get-Command` 或 `which` 确认，再改用当前平台等价命令。Docker Runner 模式下按 Runner 容器（默认 Linux）引导，而不是宿主 Windows。
+
+### 10.3 技能库（Skill）
+
+技能是给 AI 的「专项工作手册」。例如：
+
+- 项目的编码规范；
+- 某个框架的最佳实践；
+- 发布流程；
+- 环境安装指南。
+
+四种来源：
+
+1. **内置 `env-setup`**：首次启动自动放入，教 AI 在缺少语言/工具链时自动安装；
+2. **扫描 AI 工具**：把 ZCode / Claude Code / Codex / OpenCode 等工具里已有的技能批量导入；
+3. **导入本地技能**：选择一个包含 `SKILL.md` 的目录；
+4. **新建技能**：在看板里直接写名称、描述、正文。
+
+技能的作用范围：
+
+- **全局**：所有项目都能用；
+- **专属·项目名**：只有该项目能用。
+
+注意：
+
+- 技能存放在数据目录的 `skills\` 里，**不会写进项目目录**；
+- 系统提示词里只放「名称 + 描述」索引，AI 需要时再用 `read_skill` 读取全文，所以技能多也不会撑爆上下文；
+- 删除外部导入的技能，只是删除 Orcsy 里的副本，原工具目录里的样本还在，可以重新扫描找回；
+- 删除自建技能不可恢复。
+
+### 10.4 Issues 自动导入
+
+如果你把项目托管在 GitHub / Gitee / GitLab / Gitea，可以让 Issue 自动变成任务。
+
+配置步骤：
+
+1. 项目「设置」→ 打开「绑定远程仓库 Issues」；
+2. 填仓库 URL，例如 `https://github.com/owner/repo`；
+3. 选择平台（自托管 GitLab/Gitea 必须手动选）；
+4. 填认证信息：
+   - token（推荐；GitHub 只支持 token）；
+   - 或账号 + 密码（GitLab / Gitee / Gitea 支持）；
+5. 可选：填自动拉取间隔（分钟，0 表示只手动拉取）；
+6. 保存。
+
+使用：
+
+- 项目卡片点「拉取 Issues」→ 把 open 状态的 Issue 导入任务队列；
+- 优先级默认 `P2`；Issue 带 `P0`~`P4` 标签时按标签；
+- 任务文件带来源标注，已导入过的（包括已归档）不会重复导入；
+- **单向导入**：Orcsy 不会把任务状态写回 Issue。
+
+### 10.5 镜像源与国内网络
+
+如果你在国内、没有代理，下载依赖可能很慢或失败。Orcsy 提供了三层兜底：
+
+1. **镜像源测速**：设置页「🪞 镜像源管理与测速选源」→ 点「测速全部源」→ 点「应用最快源到环境变量」；
+2. **环境变量**：在「Agent 子进程环境变量」里填 `GOPROXY`、`PIP_INDEX_URL`、`npm_config_registry`、`HTTP_PROXY` 等；
+3. **env-setup 技能**：AI 发现缺少工具链时，会按技能自动安装；包管理器失败时自动切换国内镜像直下。
+
+镜像源类别包括：Go 安装包、Go 模块代理、npm registry、pip index、Node.js 安装包、JDK、Python 安装包。你可以禁用不想要的源，也可以添加自己的内网镜像。
+
+> ⚠️ 「应用最快源到环境变量」会覆盖你手动填的同类环境变量。应用后请检查一下文本框内容。
+
+### 10.6 多项目、并行与专属模型
+
+- 每个项目一个 Agent，互不干扰；
+- 设置页「并行 Agent 数」大于 1 时，多个项目可以同时执行（1~16）；
+- 同一个项目同一时间只做一个任务；
+- 项目可以绑定专属模型：例如简单项目用便宜模型，复杂项目用强模型；
+- 专属模型只覆盖你填的字段，没填的自动继承全局。
+
+### 10.7 通知
+
+设置页「🔔 提醒设置」：
+
+- **提示音**：完成播内置「叮咚」音，受阻播内置警示音（音频缺失时回退 Windows 系统音）；
+- **系统通知**：托盘气泡，看板没开也能收到；
+- 手动停止（取消）不提醒；
+- 用 `--no-tray` 启动时没有托盘，系统通知没有渠道。
+
+#### 外部告警（邮件 / Webhook）
+
+设置页「🔔 通知与应用 → 告警通知」，或 config.yaml 的 `alerts` 节。默认关闭，人不在电脑前时把需要关注的事件推到手机/邮箱：
+
+- **事件**：任务完成/受阻、审查退回/审查异常、待审批（工具操作/合入风险/多人会签/任务级）、项目熔断、预算暂停；
+- **通道**：SMTP 邮件与 HTTP Webhook（可配 HMAC 签名头）；每个通道旁有「发送测试」（会先保存当前表单再发送）；实际推送还需打开顶部总开关与对应通道开关；
+- **规则**：每个事件独立开关、通道、冷却秒数、重复提醒间隔与次数。冷却防同一事件短时间重复；重复只对「待审批/熔断/预算」等持续状态生效，处理完自动停止；全局每分钟发送上限防刷屏；
+- **时机**：完成任务/受阻/审查在任务收尾时发送；待审批等状态事件每 30 秒扫描一次（可调）；
+- **凭据**：SMTP 密码 / Webhook 签名密钥保存在本机凭据库（headless 环境为 0600 `secrets.json`），config.yaml 只留 `secret://` 引用，看板只回掩码；
+- **出网**：Webhook 地址自动加入出网白名单；SMTP 是直连你配置的服务器，不走 HTTP 白名单；
+- **旁路**：告警发送失败只记日志与审计，不影响任务执行。
+
+### 10.8 数据脱敏（敏感信息不出本地）
+
+Agent 干活时会读工作区文件、执行命令、接收任务描述——如果里面有 API 密钥、数据库密码，默认会随请求原文发给你配置的模型厂商。数据脱敏在**发送前**把这些内容在本地掩除：
+
+- **处理只在内存中进行**：不写临时文件、不进日志，任务结束立即清除映射，任何时刻磁盘上没有脱敏数据副本；
+- **高置信规则默认开启**：只掩格式自证敏感的令牌——`sk-` 系 API key、GitHub/GitLab 令牌、AWS/Google/Slack 密钥、JWT、PEM 私钥块、`Bearer` 认证头、URL 里的 `token=` 参数、数据库连接串密码段；
+- **占位符可读**：模型看到的是 `[REDACTED:api_key:abc123]` 这样的占位符，能区分多个不同密钥；
+- **写回自动还原**：模型把占位符写进文件（如「把密钥复制到 CI 脚本」「改 .env 后整文件回写」）时，落盘前自动还原为真实值——复制密钥类任务照常完成；
+- **finish 结论保持脱敏形态**：任务总结里出现的是占位符，密钥不会写进任务文件；
+- **键值对增强规则默认关闭**：`api_key=xxx`、`"password": "xxx"` 这类规则覆盖面广，但文档示例、测试夹具里的假密钥也会被替换（模型会读到占位符而非原文），确认工作区没有这类内容再开启；
+- **自定义正则**：单位内部约定格式的令牌（如 `PROJECT_SECRET_xxx`）可以加自定义正则，每行一条，保存立即生效。
+
+在看板「设置 → 🛡 数据脱敏」调整，也可以在 config.yaml 的 `masking` 节配置（`enabled` / `enhanced_rules` / `custom_patterns`）。
+
+### 10.9 自动更新与重启
+
+- 启动时自动检查更新（可关）；
+- 顶部「检查更新」→ 有新版本时点「更新到 x.y.z」；
+- 更新源仓库 URL 支持 **Gitee 与 GitHub**（设置页「🔔 通知与应用 → 应用」，0.32.0 起）：默认官方 Gitee 源，可改成自己的 GitHub 仓库镜像（如 `https://github.com/xxx/orcsy`）；私有仓库在旁边填访问令牌（GitHub 用 Personal Access Token）；
+- **更新通道**（设置页同一卡片）：`latest` 取版本号最高的 Release；`stable` 取说明中标注「发布通道：stable」的最新 Release。默认 `latest`；stable 未标记时会明确提示，不会静默降级。手动导入本地安装包不受通道限制，仍可升/降级；
+- 更新包在后台静默安装，程序自动重启，页面自动刷新；
+- 装在 `Program Files` 等系统目录时，会弹一次 UAC 授权；
+- 更新失败会自动回滚，并打开安装日志；
+- 也可以「手动导入本地安装包」：选择 `orcsy-update-*.zip`，支持同版本覆盖、升级、降级；
+- 更新包按**当前程序架构**选择：ARM64 原生版只领 `orcsy-update-*-windows-arm64.zip`，某版本未提供 ARM64 包时会明确提示，不会把原生程序悄悄替换成 x64 仿真版。
+
+> ⚠️ **降级注意（运行台账）**：运行台账是 0.25 起的新能力，涉及 `runlog` 配置节与 `runs/` 目录。旧版本不认识该配置节：降级后**不要**在旧版本里修改台账相关设置（保存任意设置可能把 `runlog` 节连同自定义目录一起写丢）；台账数据文件不会被删除。降级前请备份 `config.yaml` 与台账目录；升级回新版本后，程序会按配置和上次运行目录自动接回历史记录。
+
+### 10.10 看板登录密码
+
+默认只监听 `127.0.0.1`，只有本机能访问，不需要密码。
+
+如果你要：
+
+- 用 `--host 0.0.0.0` 让局域网访问；
+- 用 Docker / systemd 部署到服务器；
+- 通过反向代理暴露到公网；
+
+**必须设置登录密码**。非回环地址 + 空密码时程序会拒绝启动；如果绕过这层保护对外暴露，任何能访问端口的人都能操作看板、改配置、启停任务（密钥只显示掩码，但仍可被替换）。
+
+设置与重置位置：
+
+- 设置页「⚙️ 应用」→「看板访问密码」（留空保持 / 输入即改 / 清除即关鉴权，独立保存、与调度/端口/日志保留解耦）；
+
+- 密码在 `config.yaml` 中一律采用 **PBKDF2-HMAC-SHA256 (100,000 次加盐哈希)** 密文安全存储，明文不入库；
+
+- **忘记密码时**：管理员登录服务器在终端运行 `orcsy reset-password`（或简写 `orcsy passwd`）即可快捷重置密码（支持交互式隐藏输入），或使用 `--clear` 清除密码恢复本机免密模式：
+
+  ```bash
+  orcsy reset-password                    # 交互式安全重置（带隐藏输入与二次确认）
+  orcsy reset-password <新密码>            # 命令行直接指定新密码
+  orcsy reset-password --clear            # 清除密码，切回本机免密访问
+  ```
+
+- **Windows 安装版注意**：安装目录下没有 `orcsy` 命令，可执行文件是 **`orcsy-web.exe`**。先退出托盘里的 Orcsy，再打开 CMD / PowerShell，`cd` 到安装目录（默认 `C:\Program Files\Orcsy`）执行：
+
+  ```bat
+  orcsy-web.exe reset-password --clear    # 清除密码，切回本机免密访问
+  orcsy-web.exe reset-password            # 或交互式重置新密码
+  ```
+
+  配置文件默认在 `%APPDATA%\Orcsy\config.yaml`，普通权限即可修改，无需管理员；CLI 只改配置文件，**改完必须重启 Orcsy 才生效**。
+
+- `--clear` 仅允许回环地址（`127.0.0.1`）：如果配置了局域网/公网监听地址，命令会拒绝免密，请改用重置新密码。
+
+设置后打开看板会先出现登录页：输入密码 → 点「登录」。顶部右侧会出现「退出」按钮。
+
+行为：
+
+- 登录后会话有效期 7 天；登录页勾选「记住这台设备」时 30 天（手机远程访问少掉登录）；
+- 登录成功同时下发会话 Cookie 与 Bearer Token 双凭证：Cookie 丢失（移动端反代/切网）时 Token 仍保持登录；
+- 程序重启后需要重新登录；
+- 修改密码后所有旧会话立即失效；
+- 鉴权不替代 HTTPS。公网部署请再套一层反向代理（nginx / caddy）上 HTTPS。
+
+### 10.11 日志、开机自启与端口
+
+**日志**
+
+- 看板底部的「运行日志」只显示最近一段，完整日志在数据目录的 `logs/orcsy.log`；
+- 设置页「⏱ 调度与看板」可以设置：
+  - **日志保留（天）**：默认 7 天，写满后归档到 `logs/archive/`，超过天数的旧日志自动清理；`0` 表示关闭自动清理；
+  - **日志总占用上限（MB）**：默认 200，活动日志 + 备份 + 归档合计超限时从最旧的删起；`0` 表示不限制；
+- 保存后立即按新规则执行一次清理。
+
+**开机自启**
+
+- 设置页「⚙️ 应用」→ 打开「开机自动启动」；
+- 写入当前用户注册表，不需要管理员权限；
+- 托盘菜单里也有「开机自启动」勾选项；
+- 不想要自启时，关掉开关即可。
+
+**看板端口**
+
+- 设置页「⏱ 调度与看板」→「看板端口」；
+- 保存后**下次启动生效**；
+- 也可以用命令行 `--port 8080` 临时覆盖；
+- 端口冲突时的行为见 [12.1](#121-看板打不开--端口被占用)。
+
+---
+
+### 10.12 任务审查（Review Agent）：第二个模型把关
+
+Orcsy 支持在任务完成后、合并归档前，由一个**独立的审查 Agent**（与执行任务的 Agent **不是同一个模型**）检查任务成果：对照需求与验收标准抽查实现、（可选）实际跑测试验证。审查通过才合并主分支并归档；不通过则带着问题清单自动返工。
+
+**任务明确不需要测试时**（文档/配置类改动），可在任务 frontmatter 写 `review_no_tests: true`：审查 Agent 不再获得 `run_command` 权限，只做代码/diff 核对；提示词同时明确「未运行测试」不作为失败依据，`pytest` 退出码 5（未收集到测试）也不算失败。
+
+**默认状态：审查未启用。** 没配置审查模型时一切照旧（任务完成即合并归档）。想开启，只需要给系统配置**第二个模型**（可以是便宜的小模型）：
+
+1. 打开设置页「🔍 任务审查（Review Agent）」卡片；
+2. 填写审查模型的 provider / base_url / api_key / model（点「获取模型列表」可拉取候选）；
+3. 保存。审查门即刻对**全部项目**默认生效（某个项目不想要时，在该项目「设置」→「审查 Agent」里单独关闭）。
+
+**硬性规则：审查模型不能与任务模型相同。** 任务模型在设置页「大模型接入」配置（项目可绑定专属模型）；审查模型与之同名时保存会被拒绝——两个不同的模型交叉验证，防止「自己审查自己」。
+
+**审查是怎么工作的：**
+
+- 任务 Agent 报告完成后，改动先提交到工作分支（**还不合并**）；
+- 审查 Agent 只读核查代码：对照任务里的验收标准逐条检查，「允许执行测试命令」开关打开时（默认）会实际跑测试验证；
+- 通过 → 自动合并主分支 → 归档到「已完成」；
+- 不通过 → 任务带着审查意见**自动返工**（意见写在任务正文里，执行 Agent 下轮直接看到）；返工次数默认 2 次（全局可调 1~10，项目可单独设置），用完转「受阻」等人工裁决——此时成果保留在工作分支上，可以人工检视或手动合并；
+- 审查中途程序被关掉也没关系：改动已经提交在分支上，下次启动自动补审，不会重跑任务。
+
+**返工与提交：** 返工过的任务通过审查后，多次返工的提交会自动收敛为一个提交再合并（「返工通过后收敛提交」开关，默认开），保持主分支历史整洁。
+
+**数量上限怎么填：** 返工次数（全局默认 2 次）与单任务轮数上限（`max_agent_turns`）都支持填 **`-1` = 不设上限**：
+
+- 返工次数填 `-1`：审查不通过就**一直返工**，不会自动转「受阻」（适合"必须改到通过"的场景，注意会持续消耗 token）；
+
+- 轮数上限填 `-1`：任务可以跑任意多轮。系统仍有**分层防死循环护栏**兜底，不会无限空转，但长任务确实可能跑很多轮：
+
+  - 同一文件累计读超过 5 次直接拦截；代码类角色连续只读不写会先进入「落盘检查点」，无视后熔断；
+  - 完全相同参数重复：3 次提醒、8 次熔断（`run_command` 轮询服务放宽到 12 次）；
+  - 参数变化但结果相同：3 次提醒、6 次熔断（`run_command` 10 次；`ok`/成功等低信息量结果 12 次，避免误杀正常点击）；
+  - A/B 交替重复结果：最近 10 次调用中同一结果出现 5 次即熔断；
+  - 连续多轮既没有文件改动、也没有新结果：10 轮提醒、16 轮熔断；
+  - 连续复读相同说明且无进展：3 轮提醒、6 轮熔断；连续 3 轮不调工具视为卡住收尾；
+  - 纯轮询（截图/等待/日志）连续 60 次也会熔断，等待条件请用 `browser_wait`。
+
+  成功写文件/拆分任务会重置重复计数；`browser_snapshot`、`browser_wait`、`browser_console`、`browser_network`、`dev_server_logs` 等轮询工具豁免。护栏只在检测到打转时提前收尾，不会给 `-1` 强加整体轮数上限。
+
+**看板上的标记：** 任务卡片上 `🔍 待审查` 表示已完成正在审查或等待补审；`🔍 返工 ×N` 表示被审查退回过 N 次。项目卡片上会显示「审查开启 / 审查关闭 / 审查模型冲突」状态。
+
+**成本提示：** 审查每次约消耗 3~8 轮只读调用的 token，在设置页「用量统计」里按审查类单独记录，可与执行消耗分开核算。
+
+**审查发现的核实：** 审查返回的结构化问题会核对文件路径与行号；文件不存在、路径越出工作区或行号超出文件范围时标记「未核实」并给出原因。未核实项仍展示，但不单独触发强制不通过，避免模型编造行号把任务卡死。
+
+**独立安全审查轮（默认开启）：** 在 AI 审查之前，系统先做一轮确定性安全检查，不额外调用模型：高置信明文密钥（阻断级）与项目配置的依赖 CVE（默认也阻断）。失败会跳过 AI 审查并直接返工，任务正文写入独立的「## 安全审查结果」节（不再覆盖「## 审查结果」）。设置页「任务审查」卡片可调：
+
+- **阻断阈值**：`major`（默认）= 密钥与 CVE 都阻断；`blocker` = 仅密钥阻断，CVE 只作为提示。该阈值独立于项目质量门的阻断级别。
+- **保留问题条数上限**（`review.max_issues`，默认 100）：任务正文与返工输入只保留严重度优先的有限条数，单条说明过长会截断；未列出的问题仍计入通过/不通过判定与汇总计数，运行台账也按同一上限保留证据。
+- 安全审查通过时，其结论会作为机器证据交给 AI 审查，AI 不再重复报告密钥/CVE 类问题，专注语义风险。
+
+**审查质量与申诉（防挑刺）：** 审查意见是待验证的假设，不是命令。
+
+- 返工 Agent 逐条核对：意见成立则做最小修复并跑测试；不成立、与验收标准冲突、或修复会破坏既有行为时，不要盲改；可用 `run_command` 跑反证，并在 `finish.review_disputes` 中按审查意见后的 `[id:xxxxxxxx]` 提交理由与证据。
+- 审查模型复核申诉：申诉成立则撤回；不成立必须说明理由（rebuttal）；只重复原结论、无新证据的申诉项由系统降级为提示，不再阻断。
+- 人工可在任务「运行记录」展开对应审查 run，逐条「接受 / 驳回」（驳回必须填理由）；全部阻断项驳回后显示「重新入队（应用驳回）」，下一轮按 `文件+行号+严重度` 指纹过滤已驳回项。裁决写入 `review.json`、运行事件、审计与任务进度。
+- **返工轮默认必须运行 test/build/lint/typecheck 并成功**（`review_no_tests` 任务豁免）；审查意见声称某测试失败时，系统会复跑其 `repro_command`，复现不了自动降级。三个开关都在设置页「任务审查」。
+
+### 10.12.1 合入前质量门：CI 命令 + 确定性检查
+
+除了 AI 审查，还可以给项目配置两层**机器门禁**，在合并前、AI 审查之前执行（默认关闭）：
+
+1. **CI 门禁**：按顺序执行项目自己的 lint / 类型检查 / 构建 / 测试命令；
+2. **确定性质量门（VAL-01）**：内建规则检查 AI 漂移——幻觉依赖（导入了依赖清单里没有的包）、未处理异步（`asyncio.create_task`/单行 `fetch` 未等待或保存）、重复代码块、Python 复杂度跳变，以及**明文密钥泄露**（OpenAI/AWS/GitHub/Google/Slack/JWT/PEM/Bearer/URL token/连接串密码等高置信格式，阻断）。
+
+**失败会跳过 AI 审查**（省 token）并带证据返工；任务正文写入「## CI 门禁结果」或「## 质量门结果」，下一轮执行 Agent 直接看到。可选 CI 步骤失败只记录告警，不阻断；质量门的次要提示（重复块/复杂度）也只提示不阻断。
+
+质量门结果同时带**检查项状态**：密钥扫描显示通过/失败；依赖 CVE 显示「未执行」——质量门本身不发起网络请求，不会把「没报错」当成「CVE 审计通过」。需要实时 CVE 审计时，在 CI 步骤里配置 `pip-audit` / `npm audit` 等联网命令。
+
+任务完成时，结果备注会追加一行「[完成证据]」：本次运行实际通过的验证命令类别（test/build/lint/typecheck）、截图数量、CI 与质量门结论；什么都没采集到时会明确写「未采集到」，不把模型自述当成已验证。证据同时写入运行台账 `completion_evidence` 事件与 `meta.json`。
+
+**在看板配置**：项目 →「设置」→「合入前 CI 门禁」：
+
+- CI 步骤：名称、命令 argv（JSON 数组，如 `["npm", "run", "lint"]`，不经 shell、须在命令白名单内）、超时 1~3600 秒、是否必需；
+- 确定性质量门：开关、阻断级别（重要问题 blocker/major 或仅 blocker）、跳过路径 glob。
+
+也可以直接改 `config.yaml` 的项目节：
+
+```yaml
+ci:
+  enabled: true
+  steps:
+    - name: lint
+      command: ["ruff", "check", "."]
+      timeout_seconds: 300
+    - name: unit
+      command: ["uv", "run", "python", "tests/run_all.py", "--unit-only"]
+      timeout_seconds: 600
+      required: false
+quality_gate:
+  enabled: true
+  fail_on: major
+  exclude: ["**/migrations/**"]
+```
+
+**边界**：CI 在任务分支的已提交成果上跑；「合并前复测」在隔离候选与最新基线合并后再跑一次，两者可同时开启。VAL-01 首版支持 Python 与 JS/TS，只检查本次新增的导入与异步调用；重复块/复杂度为提示级。
+
+### 10.12.2 外部 Harness 编码执行器（可选）
+
+默认所有任务走内置 Agent。若想把「写代码」交给本机可信 CLI（如企业自研编码器），可在 `config.yaml` 注册 Harness：
+
+```yaml
+harnesses:
+  local-coder:
+    executable: /opt/coder/bin/coder   # 必须绝对路径
+    args: ["run", "--non-interactive", "--output", "jsonl"]
+    input: stdin                       # stdin | prompt_file
+    output: jsonl                      # text 仅诊断，不自动判成功
+    timeout_seconds: 1800
+    model_identity: ""                 # 开启审查时必填
+    reports_usage: false               # 硬预算开启时必须为 true
+```
+
+看板也可直接维护同一份注册表：设置 → 工具与网络 → Agent 工具与访问权限 → 权限模式与环境 →「外部 Harness 注册表」，支持可视化添加/编辑（名称、可执行文件、argv、输入/输出、超时、模型身份与用量上报），也可切换 JSON 编辑；保存后立即生效，空注册表表示全部走内置 Agent。「检测本机 CLI」可自动探测 Claude Code / Codex CLI 并填入预设（Claude 含 `Bash(python:*)` 放行；Codex 使用 `--approve-for-me` 与 `~/.codex` 配置），检测到多个 CLI 时弹窗多选；确认后保存（安装版同样支持）。
+
+然后在项目设置「编码执行器」选择 external 与该 Harness。外部 Harness 只在**已启用 Git worktree 的代码任务**上生效，PM/QA 等只读角色仍走内置 Agent；它只负责改动工作区，不 commit/push，改了什么、能否合入由 Orcsy 重新计算。终结事件必须是恰好一行 `{"type":"result","status":"completed|blocked|error","summary":"..."}`；进度事件可选。开启审查但 Harness 未提供 `model_identity`、或开启硬预算但未提供可信用量时，预检会直接拒绝启动（fail closed）。Claude Code 与 Codex CLI 的具名适配已完成并通过 Windows + Linux 真机验收（M3）：真实任务可自行改码、跑单测，Orcsy 重算 diff 后合入；停止、异常退出、未登录与断网均按 fail closed 收口，CLI 只往 stderr 报错时关键原因会回填到任务备注。
+
+项目小组成员也可在「项目小组」名册中单独选择执行器与 Harness（留空继承项目）。项目不是 Git 仓库、含嵌套仓库（gitlink）、未启用每任务 worktree 隔离、尚未注册 Harness，或成员角色不产出代码时，看板会禁用 external 并显示具体原因。
+
+
+---
+
+### 10.12.3 任务级事务沙盒（可选）
+
+默认关闭。开启后仅对启用**每任务 Git worktree** 的代码任务生效：
+
+- 任务取消或执行异常时，按配置回滚 worktree 文件到任务开始时的提交，删除未跟踪的代码文件；
+- 保留 `tasks/` 与 `AGENT.md`，不误删任务队列与项目指引；
+- 记录并清理本次任务启动的 `run_command` 进程组、`dev_server_*` 服务、浏览器与外部 Harness 进程；回滚后校验端口释放（POSIX 进程组 / Windows 进程树，后者为尽力而为）；
+- 审查 / CI / 质量门失败**默认不回滚**，成果保留供返工；
+- 回滚失败会保留 worktree/分支并标记 `transaction_rollback_failed`，交人工处理；
+- 任务弹窗「运行记录」展开后可见事务状态/基线/隔离级别/进程端口计数；仍保留 worktree 时可点「回滚到此事务基线」人工回滚（仅看板登录会话，需二次确认，写审计）。
+
+强隔离仍由 **Runner 容器**（`run_command`/LSP）或「命令前缀沙箱」提供，事务只做清理，不是 OS 沙箱；数据库写入、外部 API、宿主机全局临时文件以及任意命令在系统其他目录的副作用**不在回滚范围**。配置在 `config.yaml` 的 `transactional_sandbox`，看板「高级执行」可开关并选择回滚触发条件。
+
+### 10.13 多模型 Agent 项目小组（Project Team）协同
+
+Orcsy 0.22.0 引入了**多模型 Agent 项目小组（Project Team）**。用户可以自由组合多个不同专长大模型的 Agent 组成研发团队进驻任意项目，完成复杂需求的分工协作：
+
+- **👑 项目经理（PM）**：只读摸底项目代码库与架构，将需求拆解为职责明确的子任务并使用 `depends_on_refs` 编排 DAG 有向无环依赖图；或对简单单端任务直接调用 `reassign_task` 转派下游。
+- **⚙️ 后端 / 🎨 前端开发工程师**：在按任务隔离的 Git Worktree 沙盒中专注本端编码与单测，Prompt 自动透传前置依赖任务的交付物摘要（接口契约）。
+- **🧪 测试工程师（QA）**：拉起本地服务与无头/桌面浏览器进行端到端联调测试；发现缺陷调用 `report_bug` 派发 Bug 修复任务，原测试任务自动挂靠依赖并进入等待回归状态，待前后端修复后自动唤醒 QA 开展多轮回归测试。
+- **🛡️ 强制 Worktree 沙盒隔离 + 人工把关最终提交**：所有写代码角色按任务在独立 worktree（`.worktree-arranger/<任务ID>`，分支 `orcsy/task/<项目>/<任务ID>`）中编码，通过审查后仅增量合入主分支工作区（未提交状态），**默认绝不自动执行 git commit 与 git push**，最终提交权 100% 留给人把关（见 [10.14 人工把关提交](#1014-人工把关提交待人工提交--独立审查页)）！
+- **🧠 并发子代理探索（delegate_explore）**：项目经理与各开发角色都能在开工摸底时一次派生 2~4 个**只读子代理**，并行调研数据层、路由、鉴权、既有测试等不同模块，单轮拿到汇总报告，显著压缩串行翻阅文件的耗时。子代理严格只读、有扇出与轮数上限、同样受「强制停止」约束。
+- **⚡ 按厂商配额自适应并发（subagent.max_parallel / adaptive）**：真正打给厂商的在途请求数受「子代理并发预算」约束（默认 4，与单次派 4 个子代理的熔断值无关）。厂商从不公开并发上限，所以默认开启自适应：撞到 HTTP 429 立即对半降并发并让整个配额池静默（优先按 `Retry-After` 等待），连续成功后逐步爬回；**低配额套餐下表现为「变慢」而不是「部分子代理失败」**。同一 `base_url + api_key + model` 共享一个预算池，多个项目并行时也不会各限各的。
+- **📦 拆分完成即归档**：PM 完成需求拆解并派发后，父任务标记为「已完成」自动归档到 `tasks/done/`，活跃列表只保留接力的子任务，看板不再堆满已拆完的原任务。
+- **⚡ 同周期链式推进（chain_within_cycle）**：依赖解锁后毫秒级连续接棒推进下一阶段，单个需求无需跨越多个 300 秒调度周期即可完整闭环。
+- **🔁 配置保存即生效（无需重启）**：在看板/项目对话框保存小组配置后，正在执行的任务不打断，**最迟在当前任务结束后的下一个任务边界**使用新配置（模型、工具、成员、轮数、权限等）——调度器会在同一周期内重建 Agent 并续跑，不再等下一轮调度与最长 300 秒的间隔。`QA 最大回归轮数`（正数 1~100，**-1 = 不设上限**）、审查轮数这类收尾判定值在判定时直接读取最新配置；**调高 QA 上限会自动重新入队**此前因轮次超限受阻的任务。日志文件路径保存后也会立即切换。仍只有看板 host/port（socket 绑定）与直接手改 `config.yaml` 需要重启。
+- **🛠️ 运维/DevOps 工程师（`devops`，0.31.0）**：专职容器化与交付面——Dockerfile、docker-compose、CI/CD 流水线脚本、K8s 声明与环境配置的编写维护。可写代码（产基础设施文件），沿用项目既有镜像/registry/tag 约定，严禁在清单中写明文密钥。
+- **👁️ UI 视觉审查专家（`ui_critic`，0.31.0）**：只读视觉把关角色——拉起前端服务后用浏览器截图/快照对页面排版、间距、响应式缩放做纯审美审查；发现视觉缺陷逐条 `report_bug` 定级（blocker/major/minor）派给前端修复，自身不改业务源码，报完 Bug 自动进入等待回归。
+- **🔒 安全合规审计工程师（`security`，0.31.0）**：只读安全审查角色——聚焦本次变更范围做静态扫描与依赖 CVE 检索，追踪「用户输入 → 危险汇点」数据流（SQL 注入、越权、硬编码密钥）；确认的风险逐条 `report_bug` 附攻击场景与修复建议，无实证的理论问题不得定为 blocker。
+- **👥 双层配置复用**：全局设置页「👥 多模型项目小组 (Team)」一次配置各角色专属模型 + 项目设置弹窗自由引用与局部技术栈微调；每个角色都内置一套职责规范提示词模板（可一键载入或自定义）。
+
+> **老版本升级后如何加入三个新角色（0.31.0 的 `devops` / `ui_critic` / `security`）**：
+> 升级只扩充了「可选角色清单」，老配置的预设池仍是原四个默认预设——按需两步接入：
+> ① **补预设**（可选）：设置页「🤖 模型与团队 → 多模型项目小组」点 **「补齐全部内置角色预设」**，缺失的内置预设（含原四角色，带职责模板与默认轮数，与内置角色元数据一致）进入草稿，模型默认继承全局，检查后点「保存角色预设池」生效；
+> ② **进驻项目**：项目「设置 → 多模型 Agent 项目小组」里点 **「+ 添加成员」**，角色类型下拉选对应角色即可（新建项目的默认成员名单已含三者）。不建预设直接加成员也可以——模型与工具走角色内置默认，可再在成员卡里微调。
+
+> **只读验证角色语义**：`ui_critic` / `security` 与 QA 同属「只读验证型角色」——
+> 通过 `report_bug` 报出 **blocker/major** 缺陷后任务保持打开进入等待回归（不会误归档 done）；
+> 只有 **minor** 问题时 Bug 照常登记，但任务直接完成，不进入无限回归循环。
+> 验收通过无文件改动时正常完成（不误判空转 blocked）。
+>
+> **审查任务必须写范围**：PM 拆单时，指派给 QA / UI 视觉审查 / 安全审计的子任务必须提供
+> `description`（QA：模块/页面范围与验收命令；UI：路由/页面清单 × 视口 1440/375 × 主题 明/暗
+> 的覆盖矩阵），未写会被 `create_tasks` 拒绝，避免每轮重新猜审查范围。
+>
+> **无文件改动的完成语义**：任何角色（含后端/前端等代码角色）执行冒烟、巡检、
+> 只读核对类任务时，只要 `finish(action="completed")` 且 `files_changed` 为空，
+> 即使 worktree 没有实际改动也直接判 `done`。若 Agent 声明了 `files_changed`
+> 但 worktree 实际没有任何改动，仍判 `blocked`，避免把自相矛盾的“假完成”当成成功。
+
+---
+
+### 10.14 本地调试与 Chromium 浏览器自动化（Local Debug）
+
+针对 Web 与 API 项目，Orcsy 内置了基于 CDP 协议的本地调试工具链（测试工程师 QA 默认开启，开发角色按需可选）：
+
+- **Chromium 浏览器自动化（`browser_*`）**：通过纯 Python CDP 直连本地安装的 Google Chrome 或 Microsoft Edge（零外部 driver 依赖），支持元素结构化文本快照、按 ref 寻址点击与输入、页面等待、截图落盘及 Console/Network 日志监听；
+- **开发服务管理（`dev_server_*`）**：任务中后台常驻启动 dev server（自动分配空闲端口并等待就绪），任务结束自动清理释放子进程；
+- **本地接口调试（`http_request`）**：受控放行本地/局域网 HTTP API 调试（Cookie 会话保持，受主机白名单严格约束，杜绝内网穿透）。
+
+---
+
+### 10.15 人工把关提交（待人工提交 → 独立审查页）
+
+开启项目小组或 Worktree 隔离后，Agent 的成果只会**增量落入主分支工作区**，不会自动 `commit` / `push`。项目卡片上出现红色 **「待人工提交 N」** 按钮时，点它进入**独立的人工把关提交页**（新标签页 `#/commit?project=项目名`，不再是弹窗）：
+
+**左：改动文件清单**
+
+- 列出全部未提交改动；点击任一文件，右侧立即显示它的 diff；
+- 包含嵌套 gitlink 子仓库（如 caresy 的 `caresy-api`、`caresy-web`）时，按仓库分组展示，数量为各仓库真实文件数之和；
+- 每行右侧两个动作：**`排除`**（不提交、保留在工作区）与 **`删除`**；
+- 列表头提供批量操作：**`排除临时产物 N`**、**`删除临时产物 N`**；排除/删除都只作用于该文件所属仓库。
+
+**右：代码 diff 对比**
+
+- 默认**自动换行**：超长代码行折行完整显示，不会横向被切掉；右上「自动换行」可切到「不折行 + 横向滚动」；
+- 顶部显示 **「N 行 · X KB」**，以及 **「下载补丁」** 按钮（导出该文件完整 `.patch`）；
+- 单个文件改动极大（超 100 万字符）时会提示「预览已截断」，用「下载补丁」可拿到完整内容。
+
+**排除 vs 删除（都是为了让临时测试产物不进主分支）**
+
+| 操作     | 未跟踪的新文件/目录（如 `test-output.log`、`__pycache__/`） | 已跟踪的文件（如修改过的源码）                |
+| :------- | :---------------------------------------------------------- | :-------------------------------------------- |
+| **排除** | 不提交，**保留在工作区**，稍后仍可恢复提交                  | 不提交本次修改，保留改动在工作区              |
+| **删除** | **物理删除**（目录递归删除，不可恢复）                      | **还原到 HEAD**（撤销本次修改，文件本身保留） |
+
+- **自动识别临时/测试产物**：`*.log`、`*.tmp`、`*.temp`、`*.orig`、`*.rej`、`*.bak`、`*.pyc`、`__pycache__/`、`.pytest_cache/`、`.mypy_cache/`、`.ruff_cache/`、`node_modules/`、`coverage/`、`htmlcov/`、`.nyc_output/`、`.coverage`、`tmp/`、`.DS_Store` 等；**不会**误判 `*_test.go`、`*.spec.ts` 这类真实测试源码；
+- 所有删除都会先弹二次确认，列出将被处理的文件，确认后才执行。
+
+**提交**
+
+- 填写 Commit Message；勾选「同时推送到远程仓库」则额外执行 `git push origin`；
+- Commit Message 支持 **「AI 生成」**：由项目模型阅读当前工作区改动生成；已勾选「排除」的文件不会进入生成上下文（临时产物不会出现在说明里）；
+- 点 **「确认提交主分支」** → 只提交未被排除的文件；提交后主工作区恢复干净，内部 stage 分支自动同步；
+- 含嵌套子仓库时自动编排：**子仓库先提交 → 父仓库最后提交更新后的 gitlink 指针**；推送也是子仓库先推，全部成功后才推父仓库（子仓库推送失败或未配置远端时父仓库不推送，避免远端指针悬空）；
+- 所有仓库共用当前填写的 Commit Message；页面顶部会显示本次实际提交的仓库数与文件数；
+- 如果还有被排除的文件，页面会留在原处并明确提示「已排除 N 个文件未提交（保留在工作区）：…」，方便你继续处置；
+- 全部文件都被排除时，「确认提交所有仓库」按钮会禁用，避免产生空提交。
+
+> 这个页面就是交付流程的**最后一道人工闸门**：Agent 永远不会替你 commit / push，最终提交权始终在你手里。
+
+---
+
+### 10.16 移动端远程访问（手机看板 / PWA）
+
+Orcsy 支持在手机浏览器上远程查看、编辑与新建任意项目的任务——适合外出巡检时盯进度、任务受阻时随手补一句话、灵感来了立即录入排队。
+
+**第一步：开放访问 + 设置密码**
+
+最省事的方式：桌面看板右上角点 **「📱」按钮**（移动端在底部导航「更多」的抽屉菜单里）打开「手机远程连接」向导——
+看板还只监听本机回环时，向导会给出 **「一键开放手机访问」** 勾选项：打勾并确认后自动改配置
+（`web.host: 0.0.0.0` + 自动生成强密码，只存密文）落盘并**自动重启应用**；重启后登录页会再提示一次
+访问密码，复制登录即可。
+
+也可以手动改：`config.yaml` 里把 `web.host` 改为 `0.0.0.0`（监听全部网卡）并设置 `web.auth_password`，
+重启生效。向导未开启时列出所有可达地址、生成扫码二维码、一键复制地址；重启后终端也会打印局域网地址
+与**手机扫码二维码**。
+
+> ⚠️ **安全联动**：在设置页**清空登录密码**（关闭鉴权）且未配置 `api_keys` 时，手机远程连接会**自动关闭**——
+> 监听地址自动收回 `127.0.0.1`（仅本机访问），保存消息中会明确提示（重启后生效）。无鉴权的看板暴露在局域网
+> 等于把机器交给同网段任何人；想重新开放手机访问，重新设置登录密码即可（有 `api_keys` 时远程仍受 API Key
+> 保护、不会自动关闭）。
+
+**第二步：手机连接**
+
+- 手机与电脑连**同一 Wi-Fi**，用相机扫码（或输入地址）直达看板，输入登录密码即可；
+- 登录页勾选 **「记住这台设备（30 天免重复登录）」**：签发 30 天长会话 + Bearer Token 双凭证，手机息屏、切网、反代丢 Cookie 都不容易掉登录；
+- 跨网访问可用反向代理（Nginx / Caddy 上 HTTPS）、FRP / Tailscale / Cloudflare Tunnel 内网穿透，或直接部署在公网服务器；配置 `web.public_url` 后向导与终端会优先展示你的公网域名。
+
+**手机端专属界面**（屏幕宽 ≤ 768px 自动切换，桌面布局不变）：
+
+- **极简吸顶顶栏**：只留待审批徽标与刷新，低频操作全部收进抽屉菜单；
+- **底部导航栏**：看板 / 项目 / **＋ 新建**（选项目后呼出全屏新建抽屉）/ 更多（抽屉菜单：导航、主题切换、扫描、重启、退出等都在这里）；
+- **任务全屏抽屉**：新建/编辑任务时「保存 / 取消」固定在最顶端——软键盘顶起也不会挡住按钮；正文框上方有 **Markdown 快捷工具条**（标题、待办、列表、粗体、代码块）；
+- **触屏排序**：任务卡片上的 ▲▼ 按钮，同一优先级分组内上移/下移（替代桌面拖拽）；
+- **草稿防丢**：编辑中每 0.3 秒自动暂存到本机；来电、切后台被杀后重开，提示「检测到未保存的草稿」一键恢复；
+- **防冲覆盖**：保存任务时后端做**乐观锁校验**——后台 Agent 刚改过这个任务时返回 409 冲突，弹出「保留我的修改 / 采用最新状态」由你决定，绝不静默覆盖 Agent 的回写；
+- **弱网低耗**：手机息屏自动暂停轮询，回到前台立即静默刷新；移动端轮询走轻量摘要（省略日志尾部与归档），蜂窝流量从 ~80KB/次压到几 KB；运行日志展开后随轮询自动刷新（走轻量日志端点，收起即停不耗流量）；
+- **添加到主屏幕（PWA）**：手机浏览器菜单里「添加到主屏幕 / 安装」，Orcsy 会像独立 App 一样全屏打开（带图标与启动画面）。
+
+**反向代理部署（可选）**：Orcsy 收到的对端 IP 恒为反代地址时，登录限速按 `web.trusted_proxies` 名单解析 `X-Forwarded-For` 里的真实客户端 IP——默认信任本机回环（同机 Nginx/Caddy/FRP 场景开箱即用），不会因为封禁 `127.0.0.1` 把本机也锁在门外。
+
+---
+
+### 10.17 预算与成本上限（Budget Guard）
+
+在「设置 → 预算与成本」开启，或在 `config.yaml` 的 `budget` 节配置（默认关闭）：
+
+- **单任务 token 上限**：prompt + completion 累计达到上限即停止执行；
+- **单任务成本上限**：按 `budget.prices` 里的模型单价折算人民币；没配单价的模型不计算成本；
+- **项目当日上限**：按本地自然日累计，用尽后调度器暂停该项目的新任务（正在跑的任务允许收尾）；
+- 超限不是失败：任务标「受阻」、frontmatter 写入 `block_reason: budget_exceeded`，worktree 成果保留；调高预算或等次日点「重新入队」即可续跑；
+- 用量存 `state/budget.json`，只统计开启预算后产生的模型调用；
+- 单价表示每百万 tokens 的人民币价格：
+
+```yaml
+budget:
+  enabled: true
+  max_tokens_per_task: 300000
+  max_tokens_per_project_per_day: 5000000
+  prices:
+    deepseek-chat: {prompt: 1.0, completion: 2.0}
+```
+
+### 10.18 熔断停机与恢复
+
+在「设置 → 熔断与恢复」开启/调整（默认开启），或配置 `config.yaml` 的 `resilience` 节：
+
+- **连续失败阈值**：同一项目连续 N 次失败后暂停（默认 3）；
+- **窗口失败率**：最近 N 分钟内失败率达到阈值且样本足够时暂停（默认 120 分钟 / 60% / 至少 5 个样本）；
+- 触发后项目暂停**领取新任务**，正在跑的任务允许收尾；项目卡片显示「已熔断」与原因；
+- 默认必须人工点「恢复」；勾选「窗口结束后自动恢复」则暂停满一个窗口后自动恢复一次；
+- 预算超限、任务被改写（`stale_lease`）、用户强制停止**不计入**失败，避免误熔断。
+
+### 10.19 写操作审计
+
+看板「设置 → 审计日志」可查看最近的写操作记录（只读）：
+
+- **覆盖**：登录成功/失败、退出、任务增删改/排序/停止、设置保存、项目增删改、提交确认、改动丢弃、Issues 拉取、审批响应、技能/镜像/更新、熔断恢复、API Key 写调用；
+- **每条记录**：时间、动作、操作者（`user` / `api_key:哈希前缀` / `local`）、IP、对象、结果；
+- 参数只记摘要（状态码、键名），**不记录密码、API Key、仓库 token 或任务正文**；
+- 完整日志在数据目录 `logs/audit.jsonl`，单文件超过 5MB 自动轮转，保留最近 5 份；
+- 直连改 `config.yaml` 或任务文件不会经过看板，因此不会出现在审计里（Git/文件系统是最终事实源）。
+
+### 10.20 出网白名单
+
+应用自身发起的 HTTP 统一经出口白名单判定：模型调用、Issue 拉取、镜像测速、网页抓取、更新检查与更新包下载。配置在「设置 → 工具与网络 → 出网白名单」，或 `config.yaml` 的 `egress` 节：
+
+```yaml
+egress:
+  mode: allowlist      # allowlist（默认）| off（仅排障：全放行、不写拒绝审计）
+  extra_hosts: []      # 追加主机，如 api.example.com / *.example.com / host:8443
+  audit: true          # 拒绝时写 logs/audit.jsonl（action=egress.deny）
+```
+
+- **自动放行**：配置里的模型端点、Issue 仓库（含 `api_base`）、镜像源（内置 + 自定义/禁用清单）、更新源主机，换模型/加项目后自动生效，不用重复填；
+- **回环地址**（`127.0.0.1` / `localhost` / `::1`）不是出网，始终放行——本机 dev server、浏览器 CDP、测试桩不受影响；
+- **额外主机**：`web_fetch` 要访问的第三方文档站、企业内网代理等，在 `extra_hosts` 或设置页标签里添加；`*.example.com` 同时匹配主域与子域，带 `:端口` 则只匹配该端口；
+- **拒绝表现**：模型调用 / Issue / 更新提示「出网白名单拦截」并给出加白路径；镜像测速把该源记为不可达；`web_fetch` 直接把提示返回给模型；拒绝同时写审计；
+- **不拦截子进程**：Agent 的 `run_command` 启动的 `npm` / `pip` / `git` 等子进程出网无法在应用层拦截，依靠镜像/代理环境变量与运行台账约束；文档不承诺「零外网请求」；
+- **排障**：临时把 `mode` 改为 `off`（全部放行且不写拒绝审计），定位后改回 `allowlist`。设置页会显示推导出的主机数、本次进程放行/拒绝计数与最近拒绝记录。
+
+### 10.21 团队记忆与长上下文处理（Phase 1/2）
+
+**架构黑板报 `ARCHITECTURE.md`**
+
+- 放在项目根目录，记录核心分层、模块边界、技术选型、公共数据模型与关键路由；**正文统一用英文书写**（接口/路径/标识符保留原文），以节省 token；
+- 每个任务启动时自动只读注入前 3000 字，让不同角色对项目全貌保持共识；文件不存在则不注入；
+- PM 首次拆解需求时用 `update_architecture(mode="replace")` 创建/更新；开发完成重大接口或数据表变更后用 `mode="append"` 追加 ≤200 字符的英文增量；普通小改不用维护；
+- 该工具只能写 `ARCHITECTURE.md`，不会给 PM/QA 开放任意文件写权限。
+
+**项目经验记忆 `PROJECT_NOTES.md`**（Phase 2）
+
+- 与黑板报并列的第二块记忆：测试/构建命令与坑、环境怪癖、依赖约束、易误伤的操作、验证技巧等会长期影响后续任务的经验；
+- 每个任务启动时自动只读注入首尾共 1500 字（前 600 字保留稳定约定 + 末 900 字保留最新经验——新条目追加在末尾，必须可见）；文件不存在则不注入；
+- 任务收尾前，Agent 用 `update_project_notes(mode="append")` 追加 1~3 行（每条 ≤120 字符，英文优先）；同类条目重复时用 `mode="replace"` 合并；
+- 与黑板报同款写边界：只能写该文件，单文件上限 8000 字符。任务日志、临时端口/凭证、当次调试过程不写这里；架构事实写黑板报。
+- 写满 8000 字符后 `append` 会被拒绝并给出可执行指引：先读取全文、归纳成 ≤1500 字摘要，用 `update_project_notes(mode="archive", content=摘要)` 归档——摘要带日期追加到 `LONG_TERM_MEMORY.md`，`PROJECT_NOTES.md` 精简为该摘要，之后可继续追加；
+- `LONG_TERM_MEMORY.md` 保存历史归档（上限 20000 字符，超出自动裁剪最旧段落）。它不整篇注入，提示词只给一句指引，需要更早的经验时由 Agent 用 `read_file` 按需读取。
+
+**长上下文处理（Phase 2）**
+
+- 对话历史超过软预算（估算 64K tokens；紧急情况下按模型窗口 90% 触发）时仍会裁剪旧工具结果；
+- 裁剪前先向任务模型请求本批结果的 ≤400 字摘要，追加为 `【上下文压缩摘要】` 消息——已确认的事实（路径、接口、配置值、测试结论、已做修改）不会随占位化丢失；
+- 摘要请求失败时自动降级为确定性摘要（工具名 + 每条结果开头片段），最坏情况与旧行为一致，不会更差；
+- token 估算已修正：非 ASCII（中文为主）按 ~0.7 token/字符计（旧实现约为其一半，对中文低估约 2 倍）。
+
+**需求批次共享剪贴板**
+
+- 同一 `parent_id` 需求树下的 PM 子任务、开发、QA 与 Bug 修复任务属于同一批次；
+- 开发可用 `session_share(key, value)` 暂存临时端口、测试账号、动态 JWT、临时 DSN；
+- QA 用 `session_read(key)` 直接读取，key 留空可列出可用键（不返回值）；不再靠日志正则猜；
+- 数据存 `<配置目录>/state/session_bus/`，不写任务文件、不进 Git；批次全部验收/终止后自动删除，异常残留 7 天过期；
+- 只放临时运行态，不要放长期密钥或大段文本。
+
+**依赖成果一键查看**
+
+- 任务详情「前置依赖任务」下会列出每个前置任务的状态（已完成/执行中/受阻/已删除）与成果摘要；
+- 点击任务 ID/标题直接打开该任务详情（归档任务只读）；父需求/来源任务同样可点击跳转。
+
+### 10.22 嵌套 Git 仓库兼容（gitlink / 未注册 submodule）
+
+有些项目父仓库把子目录记录成 gitlink（mode `160000`），但没有配置 `.gitmodules`（例如 caresy 的 `caresy-api`、`caresy-web`）。这种结构下 `git worktree` 检出后子目录是空的，改动也无法随父仓库合并落地，容易造成「任务显示完成但代码没进主工作区」。
+
+Orcsy 会自动识别这类仓库并切换兼容模式：
+
+- 含 gitlink 的项目**不使用 worktree 隔离**，任务直接在项目主工作区执行；子仓库文件真实可见、可修改；
+- 该项目强制**串行**执行，避免多个任务同时改同一个子仓库；
+- 运行台账与审查会合并展示父仓库 gitlink 指针 + 各子仓库 `git status/diff`，不会只看空 diff；
+- 「待人工提交」页按仓库分组展示子仓库真实改动，可逐文件预览 diff、排除/删除临时产物；
+- 人工提交会按 **子仓库先提交 → 父仓库最后提交 gitlink 指针** 的顺序自动完成，可选推送；子仓库未全部推送成功时父仓库不推送。
+
+限制：兼容模式不做 worktree 隔离/并行；子仓库提交使用各自当前分支，所有仓库共用同一条 Commit Message。适合 caresy 这类历史嵌套仓库，新建项目建议直接使用正规 submodule 或拆成独立受管项目。
+
+
+### 10.23 合并冲突自愈
+
+多角色小组并行开发时，多个任务的 worktree 分支可能触碰同一文件（如路由注册表）。当 Agent 的代码成果合入主分支工作区发生冲突时，Orcsy 不再直接报错，而是自动进入自愈流程：
+
+1. **自动标记续跑**：保留 worktree 成果（不丢弃任何代码），任务标记 `resume_run`；
+2. **冲突同步进沙盒**：主工作区未提交改动以 `git apply --3way` 打进 Agent 的 worktree（冲突标记 `<<<<<<<` 落在 Agent 可编辑的文件里）；
+3. **Agent 消解冲突**：同一角色下轮 re-enter 时，任务提示词会包含冲突上下文与解决指引，Agent 解决标记、重跑测试后重新完成；
+4. **限次防死循环**：最多自动自愈 2 次，仍冲突才转 blocked 交人工。
+
+> 自愈期间任务状态为 `open`（非 blocked），可在项目卡任务列表中看到续跑标记。
+
+> **空 worktree 自愈兜底（0.31.0）**：实测偶发（约 1/8 运行）worktree 检出后
+> 零跟踪文件、Agent 面对空目录只能 blocked。现在任务沙盒建立完成时会校验一次
+> 「非空基线」——若 worktree 为空而基准分支有内容，自动强制移除重建，故障对
+> Agent 透明。
+
+### 10.23.1 合入前重测（项目试点）
+
+在项目设置中可单独开启「合入前在最新主分支重测」，并填写 JSON 格式的命令参数数组，例如 `["npm", "test"]`。只有 Git worktree 代码任务受此门禁约束；内置 Agent 的审查测试不替代这项确定性重测。Orcsy 在隔离候选工作区合入当前已验收基线和任务提交，再运行命令，成功后才实际合入；测试失败、命令不可用、超时或主工作区出现无法覆盖的人工改动都会阻断合入并保留任务分支，需检查后重新入队。项目命令须位于生效命令白名单，最长运行 600 秒。
+
+小组 stage 模式允许主工作区仅含已落地的 stage 增量；若主工作区另有未提交/未跟踪改动，门禁拒绝运行，先人工核对并处理。首次启用前确保项目测试命令可离线运行，且不会依赖真实密钥或生产服务。此功能默认关闭，不改变未启用项目的合并流程。
+
+### 10.23.2 风险审批（全局，合入前）
+
+在「设置 → 运行与成本 → 风险审批」开启。Phase 1 单机审批仍可用：只有看板登录会话可以批准，API Key 不可代批。待审批卡会显示风险等级、原因、文件数与增删行数，并绑定任务 commit 与 diff 的 SHA-256 摘要；批准后继续 premerge/合入，拒绝、超时或审批期间内容变化都会阻断并保留任务分支。请求与决定写入 logs/audit.jsonl、运行目录 risk.json，任务正文增加「风险审批」节。
+
+**多人会签（GitLab / GitHub / 飞书 / 钉钉）**
+
+- 在「设置 → 运行与成本 → 审批 Provider」可视化添加/编辑/删除 Provider（密钥只显示掩码，留空保持原值）；点「+ 添加 Provider」旁的 ? 可查看各家所需权限。然后在「风险审批」选择 Provider 名称，把高风险策略设为 `quorum`，填写会签人数（至少 2）、允许审批的 email、回调地址与轮询间隔。
+- 最小权限：GitLab 细粒度 `Work Item: Create` + `Work Item: Read`（或经典 `api`）；GitHub 细粒度 `Issues: Read and write`（或经典 `repo` / `public_repo`）；飞书 `approval:approval`（可选 `contact:contact.base:readonly` + `contact:user.email:readonly`）；钉钉审批实例创建/读取（可选通讯录读取）。
+- 在 `approvers` 中把每个 email 映射到 Provider 身份（GitLab username、GitHub login、飞书 user_id/open_id、钉钉 userid）。**email 是唯一计数口径**，未登记账号的批准/拒绝会被忽略。
+- GitLab/GitHub 使用审批工单：Orcsy 创建 issue，审批人评论 `/approve` 或 `/reject 原因`，Orcsy 轮询评论并按不同 email 计数；**GitLab 上 `/approve`、`/lgtm` 是 MR 保留的 quick action，issue 里无法使用，请改为评论 `orcsy approve` / `orcsy reject 原因`（无斜杠普通文本）**。不推送代码分支。飞书/钉钉创建原生审批实例并轮询 task/operation records；两者的 Webhook 暂未启用，使用轮询。
+- 回调：生产环境使用 `https://<域名>/api/risk-approval/callback/{provider}`，放在 TLS 与反向代理之后；端点免登录但会按 Provider 验签。本地开发把回调地址留空即走轮询，因为 SaaS 无法回调 localhost。
+- 会签按不同 email 去重；白名单内任一拒绝一票否决；digest 变化使批准作废；Provider 故障/超时会阻断。该门禁不替代人工把关提交与 CI 门禁。无看板可达的纯无人值守运行时不要开启，否则高风险任务会等满超时后受阻。
+
+### 10.24 依赖图可视化（DAG）
+
+项目卡展开「依赖图 (DAG)」可查看任务间的依赖关系拓扑：
+
+- **分层布局**：从无依赖的根任务起，按最长路径分层排列；
+- **状态着色**：待办（蓝）/ 执行中（橙）/ 受阻（红）/ 已完成（绿）；
+- **依赖边箭头**：指向被依赖的下游任务，颜色跟随目标状态；
+- **点击节点**：直达任务详情（只读）。
+- 移动端横向滚动可查看完整图。
+
+### 10.25 Agent 提交身份
+
+当开启「Git 自动提交与合并」时，Agent 自动产生的 commit 可配置独立的作者身份，与人工提交区分：
+
+- **全局设置**：「设置 → 运行与成本 → Git 自动化」→ 自动提交/合并开关 +「Agent 提交作者名 / 邮箱」；
+- **项目覆盖**：项目设置 →「覆盖 Git 代码提交与合并策略」→ 填写该项目专属的作者名/邮箱（留空继承全局）。
+
+典型用法：全局配 `Orcsy Agent` + `orcsy@example.com`，让 `git log --author="Orcsy"` 一眼筛出所有 Agent 产生的提交。留空则跟随环境/仓库现有 git config。
+
+该开关与作者信息只在「Git 自动化」里维护；「权限模式与环境 → 高级执行」不再重复提供。
+
+### 10.26 全过程日志回放
+
+每个任务的运行详情新增全过程事件流回放：除了既有的工具调用与进度事件外，现在还记录：
+
+- **模型消息正文**（每轮 Agent 的回复内容，含截断）；
+- **模型思考摘要**（推理模型的思考内容，含截断）；
+- **计划调用清单**（模型计划调用的工具名与参数摘要）；
+- **工具执行结果**（完整结果文本，4KB 截断）。
+
+在任务详情 →「运行记录」→ 点击 run_id 展开事件流即可逐条查看。事件字段已脱敏（API Key 等敏感值不出本地）。若该 run 有事务记录，展开后还会显示事务状态、基线、隔离级别与「回滚到此事务基线」按钮（仍保留 worktree 时可用）。
+
+### 10.27 任务评论区与 @ 成员征求意见
+
+每个任务都有一个评论区。打开任务详情，往下拉到「评论」：
+
+- **你和 AI 都能留言**：你的评论标「用户」；系统的审批/状态通知标「系统」；AI 成员的回复标它的名字。
+- **`@` 成员征求意见**：在评论里输入 `@`，会弹出本项目可点名的成员（项目小组模式下是各成员；单 Agent 模式下是「项目 Agent」）。选中后发表，被点名的成员会**以只读方式**去看任务和讨论，然后把意见回复在评论区。
+  - 中文后面直接接 `@` 就行，不用加空格：`这个方案不太确定，想听听@backend`。
+  - AI 成员只能看代码、不能改任何文件，意见**只是建议**，不会自动改变任务状态。
+  - 回复会显示「↳ 回复 你的评论」，并列出它看了哪些文件。
+- **回复某条评论**：点评论右下角的「回复」，你的评论会挂在它下面。
+- **评论会跟着任务走**：任务归档后评论一起归档，仍可查看；删除任务会一并删除评论。已归档或已终态（done/cancelled）的任务是只读回看——评论可以看，不能新发。
+- **采纳到正文**：点某条评论下的「采纳到正文」，它会被追加进任务正文的「补充需求（评论区采纳）」节——那才是 Agent 执行时真正读取的内容（评论区本身不会进入执行）。待办/待审批/受阻任务可用；待审批任务采纳视为编辑，会重新触发审批；执行中/已归档/已终态不可采纳。
+
+`@` 的几个限制（防止刷 token）：
+
+| 限制                         | 默认值 | 在哪里改                                                     |
+| ---------------------------- | ------ | ------------------------------------------------------------ |
+| 同一任务同时征求意见的成员数 | 1      | 设置页「模型与团队 → 任务评论与 @Agent」或 `config.yaml` 的 `task_comments.max_per_task` |
+| 全部任务加起来同时在跑的     | 2      | 同上 → `task_comments.max_concurrent`                        |
+| 同一任务每天最多问几次       | 20     | 同上 → `task_comments.max_per_task_daily`                    |
+| 单次最多看几轮代码           | 8      | 同上 → `task_comments.max_turns`                             |
+
+> 💡 同一条评论里 `@` 同一个人只会问一次，不会重复问。重启程序后还没回复的 `@` 会自动接着问。
+> 点了不认识的成员名（比如 `@nobody`）会整条评论都不发出去，并提示可用的人选——不会悄悄忽略。
+
+### 10.28 任务审批门（执行前人工把关）
+
+「人工审批」（10.1）管的是 AI **执行过程中**的敏感操作；「风险审批」（10.23.2）管的是**合入前**；这一节说的审批门管的是更前面一步——**这个任务到底要不要做**。适合不可逆操作（删字段、改数据库迁移）或需求还没定死的任务。
+
+**默认关闭**。两种方式让任务需要审批：
+
+| 方式       | 怎么做                                                       |
+| ---------- | ------------------------------------------------------------ |
+| 按任务标注 | 新建/编辑任务时把「执行前人工审批」选成「必须」；或在任务文件里加一行 `requires_human_approval: true` |
+| 全局开关   | 设置页 →「调度与看板」→「任务审批门」→ 打开「未标注的任务执行前也需要人工审批」 |
+
+**任务上的标注永远优先于全局开关**：
+
+| 任务标注       | 全局开关 | 结果                   |
+| -------------- | -------- | ---------------------- |
+| `true` 必须    | 开或关   | 等审批                 |
+| `false` 不需要 | 开或关   | 不等（即使全局开了）   |
+| 没标注         | 开       | 等审批                 |
+| 没标注         | 关       | 不等（和以前完全一样） |
+
+**流程：**
+
+1. 调度器发现任务需要审批，把它挂起为「待审批」。**这一步不建临时副本、不花 token**；
+2. 顶部亮「🔔 待审批 N」，任务行显示「待审批」标签，排在列表最前面；
+3. 点开任务（或顶部「待审批」面板）：正文只读，但可以在评论区先讨论、`@` 成员征求意见；
+4. 填写**审批意见（必填）**，点「同意并执行」或「拒绝」；
+5. **同意** → 任务回到待办，下一轮放行**一次**执行；**拒绝** → 任务转受阻，原因写「人工审批拒绝」。
+
+> ⚠️ **同意只放行一次**。任务执行完、或被审查打回返工、或受阻后重新入队，都会**重新**触发审批。同意之后、执行之前如果你又改了任务内容，也会重新审批——改了就得再审，这是故意的。
+> 待审批的任务**没有**「重新入队」按钮：改回待办不等于同意，下一轮照样会挂起。请老老实实同意或拒绝。
+
+**超时怎么办**（设置页同一张卡片）：
+
+| 超时后         | 效果                                                   |
+| -------------- | ------------------------------------------------------ |
+| 转受阻（默认） | 任务变「受阻」，原因写「审批超时」，你可以重新入队再审 |
+| 视为拒绝       | 同拒绝，原因写「人工审批拒绝」                         |
+| 仅提醒一次     | 在评论区提醒一次，任务继续等                           |
+
+超时时间默认是 0 = 一直等。只有用 API Key 调接口时有限制：**API Key 不能代批**，必须用看板登录会话。
+
+### 10.29 项目群聊与 `@` 定向指派
+
+每个项目还是一个**群组聊天**。项目页顶部可切换「卡片 / 聊天」两种展示方式——聊天式像聊天软件，左侧是全部项目群组、右侧是所选群组的聊天窗；卡片上的「群聊」按钮则打开独立的群聊页。
+
+发一条消息就能派发任务：
+
+| 消息                                      | 结果                                                         |
+| ----------------------------------------- | ------------------------------------------------------------ |
+| `帮我完成任务编辑框的高度优化。@frontend` | 创建任务并指派给 `frontend`——**只有这个成员能接取**          |
+| `帮我完成任务编辑框的高度优化。`（不 @）  | 创建任务但不指派 → PM 照常拆单                               |
+| `帮我做一个联调页面。@frontend @backend`  | 创建任务（不指派单一执行者）并向**每位**被 @ 的成员征求只读意见 |
+| `/进度 @frontend`                         | 汇报 frontend 的待办/执行中任务（只读任务文件、不调模型）    |
+
+- 输入 `@` 弹出成员列表（键盘 ↑/↓ + 回车，或点击选择；可 @ 多个）。中文后面直接接 `@` 就行：`帮我做登录页@frontend`。
+- 点了不认识的成员会整条消息都不发。`@PM`（或不 @）走 PM 拆单；单 Agent 模式下唯一的候选是「项目 Agent」，任务保持未指派。
+- 任务标题从消息里抽取（会去掉「帮我完成」「帮我」「完成」这类开头语；描述留空，可打开任务补充）。
+- 消息与「已创建任务」确认会持久化在项目级聊天日志（`.chat/project.jsonl`）里，项目卡片显示最后一条消息作为预览。
+
+### 10.30 操作级风险分级（可选）
+
+设置 → 工具与网络 → Agent 工具与访问权限 → 权限模式与环境 →「操作级风险分级」，默认关闭。
+
+开启后，Orcsy 把工具调用与命令按风险分为六档：只读 `read`、测试 `test`、本地写入 `local_write`、提交 `commit`、合并 `merge`、部署 `deploy`；每档可独立选择：
+
+- `allow`：直接放行；
+- `ask`：挂起本次操作，在顶部「待审批」里由人批准或拒绝；
+- `deny`：直接拒绝，把拒绝原因交回 Agent。
+
+规则要点：
+
+- **deny 优先级最高**：同时命中 allow 与 deny 时按 deny 处理，`full_access` 权限模式也不能绕过；
+- 默认 `commit` / `merge` 为 `ask`，`deploy` 为 `deny`，只读/测试/本地写入为 `allow`；
+- 「额外拒绝的 glob」按**完整命令字符串**匹配，每行一个，例如 `git push --force*`；
+- 每次决策写入运行台账 `operation_risk` 事件，被拒绝的操作会留下原因，便于审计。
+
+边界：这是基于工具名、命令名与参数的**启发式分类**，不是 OS 级沙箱；真正的隔离请配合 10.31 执行沙箱或容器。配置节：`operation_policy`。
+
+### 10.31 最小权限执行层（可选）
+
+设置 → 工具与网络 → Agent 工具与访问权限 → 权限模式与环境 →「高级执行」→「最小权限执行层」，默认关闭。
+
+开启后，Agent 的 `run_command` 子进程会先做环境净化：
+
+- 默认移除名称含 `KEY` / `TOKEN` / `SECRET` / `PASSWORD` 等高置信敏感环境变量；
+- 「保留的环境变量」支持 `*` 通配（如 `ORCSY_*`），命中保留名单的变量不会被移除；
+- 可配置「命令前缀」（空格分隔的 argv，如 `bwrap --dev-bind / / --`），把命令套进 bwrap / firejail 等外部沙箱；
+- 可关闭环境净化，只保留命令前缀；
+- 发生环境变量移除或套用命令前缀时，会写运行台账 `security_event`，便于确认哪些变量被移除。
+
+边界：Windows 未配置命令前缀时只做**环境变量净化**，不是完整沙箱；命令前缀由使用者提供，需自行确认在本机可用。配置节：`exec_sandbox`。
+
+Windows 原生且**未配置 Runner** 时，可以在同一张卡片开启「Windows 原生 AppContainer 沙箱（SEC-06）」：
+
+- AppContainer 默认无网络能力，也不能读取当前用户的凭据库、`%LOCALAPPDATA%` 或用户目录（未显式授权时）；项目目录会被授予 Modify 以便执行项目脚本；
+- 工具链装在用户 AppData（如 uv 的 Python、nvm 的 Node）时，把对应目录加入「工具链额外授权目录」；系统目录和项目 `.venv` / `node_modules/.bin` 会自动加入 PATH；
+- 启动需要 `SeAssignPrimaryTokenPrivilege`（通常以管理员运行 Orcsy）；无法启用时命令直接报错且不执行（fail closed），不会静默回退为同用户执行；
+- 临时输出放在 `%PUBLIC%\OrcsySandbox`，每次命令结束删除；项目/工具链上的 AppContainer ACL 会保留，禁用沙箱后可手动用 `icacls` 移除；
+- 网络默认关闭，需要联网安装依赖时请使用 Runner 或先在外部准备好环境。
+
+### 10.32 代码图谱（可选）
+
+设置 → 工具与网络 → Agent 工具与访问权限 → 权限模式与环境 →「高级执行」→「代码图谱」，默认关闭。
+
+开启后为代码任务建立文件 / 符号 / 导入索引；Agent 可先用 `code_map` 按符号或文件锁定候选，再用 `read_file` 精读，减少大仓库里的盲读和上下文浪费。索引只读、可重建，首版支持 Python 与 JS/TS。
+
+- 「最多索引文件数」100~50000（默认 5000）；
+- 「单文件大小上限」64~4096 KB（默认 512）；
+- 每次查询写入运行台账 `code_search` 事件；
+- 小项目收益有限，大仓库 / 多模块项目更明显。
+
+配置节：`code_graph`。
+
+### 10.33 动态重规划（可选）
+
+设置 → 工具与网络 → Agent 工具与访问权限 → 权限模式与环境 →「高级执行」→「动态重规划」，默认关闭。
+
+PM 拆单时会把计划快照保存到 `tasks/.plans/<parent>.json`。任务最终受阻时，按三类条件触发重规划：
+
+1. 任务正文/备注带 `[PLAN_INVALID]` / `【计划失效】` 等显式标记；
+2. 同一计划连续两个子任务以同一类型失败；
+3. 实际耗时超过子任务 `estimate_minutes` × 耗时触发倍数（默认 2 倍）。
+
+触发后创建一条 PM 重规划任务，并把依赖失败任务的下游 `open` 任务置为 `blocked + replan_pending`，阻止错误沿 DAG 级联。每个计划最多重规划 `max_replans` 次（默认 2，1~10）；单任务失败且没有下游依赖时不触发全局重规划。运行台账写 `replan_trigger` 事件。
+
+配置节：`replan`。
+
+### 10.34 闭环指标（用量页）
+
+用量页的「闭环指标」独立于 `/api/state` 拉取，支持 7 / 14 / 30 / 90 天窗口：
+
+- **吞吐**：窗口内完成运行数 ÷ 天数；
+- **取消率**：取消运行数 ÷ 总运行数；
+- **审查返工率**：审查不通过次数 ÷ 有审查结论的运行数；
+- **P95 执行时长**：窗口内 done 运行的 95 分位；
+- **单位合格补丁成本**：总成本 ÷ done 运行数（未配置模型单价时按 0）；
+- **缓存命中率**：cached tokens ÷ prompt tokens；
+- **每日趋势**：完成 / 审查返工双柱；手机端只显示每周日期刻度，图表可横向滚动。
+
+系统会把当前窗口与前一窗口对比；吞吐上升但返工率或取消率恶化时，会明确提示「非有效扩容」，避免只看吞吐误判。指标数据来自运行台账、用量台账与任务快照；`/api/metrics` 可直接读取。
+
+成本只在设置页「预算与成本」配置了模型单价后才会计算；缓存命中率来自提示词缓存记账。
+
+### 10.35 盲测评测与工件导出（评测页）
+
+桌面顶部导航「评测」，手机在「更多 → 评测」进入。
+
+**清单 `eval.yaml`**（放在项目根目录）：
+
+```yaml
+name: demo-eval
+version: 1
+baseline: 3f2a...            # 冻结基线 commit，必填
+manual_success_rate: 0.6     # 人工流程对照（可选）
+manual_revision_minutes: 30  # 人工修订总耗时（可选）
+tasks:
+  - id: fix-null
+    kind: bugfix             # bugfix / tests / review / feature
+    split: blind             # blind / heldout
+    task_id: P2-fix-null     # 已有 Orcsy 任务 ID
+    acceptance:              # argv 数组，shell=False，逐条全部通过才算通过
+      - [python, -m, pytest, tests/test_null.py, -q]
+  - id: heldout-tests
+    kind: tests
+    split: heldout
+    task_id: P2-add-tests
+    tuning_used: false       # heldout 必须为 false
+    acceptance:
+      - [npm, test]
+```
+
+使用流程：
+
+1. 选择项目与清单路径 →「预览清单」，核对基线、任务数和 blind/heldout 数量；
+2. 「生成报告」在后台执行验收命令，页面会轮询进度；
+3. 成功率 = 任务结果为 `done` + 验收命令全部通过 + 审查结论不是 `fail`；报告含 blind/heldout 分组、人工修订/等待时间与逐任务原因；
+4. 「下载报告 JSON」保存完整报告；「导出工件包」下载 zip（报告、清单、工具 schema、策略快照、提示词、轨迹、复现说明与校验和）；
+5. 验收命令受项目命令白名单约束、不经 shell，单条命令 600 秒超时；验收失败不会让报告生成失败，只会把该任务记为未通过。
+
+CLI 也可生成：
+
+```bash
+orcsy eval --manifest eval.yaml --out report.json --export bundle/
+```
+
+边界：v1 只对**已有任务结果**评分，不自动跑完整 Agent 流水线；看板评测任务在内存中，重启程序后需要重新生成。
+
+## 11. 数据、备份与迁移
+
+### 11.1 数据都存在哪
+
+| 内容           | Windows 安装版                       | Docker                            | Linux systemd                         |
+| -------------- | ------------------------------------ | --------------------------------- | ------------------------------------- |
+| 配置文件       | `%APPDATA%\Orcsy\config.yaml`        | `./orcsy-data/config.yaml`        | `/var/lib/orcsy/config.yaml`          |
+| 技能库         | `%APPDATA%\Orcsy\skills\`            | `./orcsy-data/skills/`            | `/var/lib/orcsy/skills/`              |
+| 日志           | `%APPDATA%\Orcsy\logs\`              | `./orcsy-data/logs/`              | `/var/lib/orcsy/logs/`                |
+| 用量台账       | `%APPDATA%\Orcsy\logs\usage.jsonl`   | `./orcsy-data/logs/usage.jsonl`   | `/var/lib/orcsy/logs/usage.jsonl`     |
+| 运行台账       | `%APPDATA%\Orcsy\runs\`              | `./orcsy-data/runs/`              | `/var/lib/orcsy/runs/`                |
+| 任务指纹/租约  | `%APPDATA%\Orcsy\state\`             | `./orcsy-data/state/`             | `/var/lib/orcsy/state/`               |
+| 批次共享剪贴板 | `%APPDATA%\Orcsy\state\session_bus\` | `./orcsy-data/state/session_bus/` | `/var/lib/orcsy/state/session_bus/`   |
+| 任务           | 各项目 `tasks\`                      | `./projects/<项目>/tasks/`        | `/srv/orcsy-projects/<项目>/tasks/`   |
+| 项目指引       | 各项目 `AGENT.md`                    | `./projects/<项目>/AGENT.md`      | `/srv/orcsy-projects/<项目>/AGENT.md` |
+
+### 11.2 配置备份
+
+建议备份：
+
+- 数据目录（配置、技能、日志、用量）；
+- 运行台账目录（默认在数据目录下的 `runs/`；若在 `runlog.dir` 指定了其它位置，备份那个目录）；
+- 各项目的 `tasks/` 和 `AGENT.md`；
+- 项目代码本身（用 Git 远端备份）。
+
+API Key 首次启动会从 `config.yaml` 迁入 OS 凭据库（Windows 凭据管理器 / macOS Keychain / Linux Secret Service），`config.yaml` 只保留 `api_key_ref`。没有可用凭据库的 headless/Docker 环境会降级到 0600 的 `secrets.json`；该文件仍**不要上传到公开仓库、不要发给别人**。
+
+内置配置备份命令（1.0 稳定化 S2）。备份内容：`config.yaml` + `sessions.json`（登录会话），归档一律 `chmod 600`。
+
+```bash
+# 备份到内置本地目标（config.yaml 同级 backups/）
+orcsy backup-config
+
+# 备份到指定存储目标（见下方 storage_targets 注册表）
+orcsy backup-config --target my-s3
+
+# 升级失败回滚：从本地归档恢复（当前配置自动留 config.yaml.pre-restore 兜底）
+orcsy restore-config backups/orcsy-config-backup-<时间戳>.tar.gz
+
+# 从存储目标下载归档再恢复（第二参数是远端归档文件名）
+orcsy restore-config --target my-s3 orcsy-config-backup-<时间戳>.tar.gz
+```
+
+- 自动备份：**升级/安装新版本前会自动创建一份本地配置备份**，并按 `backup.target` 推送到远端（推送失败不阻止升级）；
+- 备份归档含 `api_key_ref` 与登录会话：Key 本体在 OS 凭据库/本机 `secrets.json` 中，不在归档内；换机器恢复后需重新输入 Key。归档与 `config.yaml` 同等保密等级。
+
+存储目标在 `config.yaml` 的 `storage_targets` 注册表声明，`backup.target` 引用其名（`local` 为内置本地目标，无需声明）：
+
+```yaml
+storage_targets:
+  my-webdav:
+    type: webdav
+    url: https://dav.example.com/orcsy/   # WebDAV 目录 URL
+    username: ""                          # 可选；留空 = 匿名
+    password: ""                    # Basic Auth 密码
+  my-s3:
+    type: s3
+    endpoint: https://s3.example.com      # 空 = AWS；MinIO/兼容空间填 endpoint
+    bucket: orcsy-backups
+    region: us-east-1
+    access_key: ""
+    secret_key: ""
+backup:
+  enabled: false          # 升级前自动备份是否也推送到远端（本地始终留一份）
+  target: my-s3           # storage_targets 目标名；local = 内置本地
+  keep_last: 10           # 本地保留份数
+```
+
+支持三种目标类型：`local`（本地目录）、`webdav`（WebDAV PUT + Basic Auth，覆盖主流 NAS/网盘）、`s3`（S3 兼容协议，如 MinIO、以及腾讯云 COS / 阿里云 OSS 等提供的 S3 兼容接入点；登录用 AWS Signature V4，无需额外依赖）。远程目标主机会自动加入出网白名单。也可以在看板「设置 → 数据与合规 → 备份与归档」里可视化配置存储目标与备份目标。
+
+### 11.3 项目归档
+
+把一个项目的任务快照一键打包推送到存储目标（定位是「快照分发 / 合规审计」，与 Git 远端互不替代）：
+
+```bash
+# 归档到内置本地目标（数据目录 archive/）
+orcsy archive-project demo
+
+# 归档到指定存储目标，并附带 runs/<项目> 运行台账
+orcsy archive-project demo --target my-s3 --include-runs
+```
+
+归档内容：`tasks/*.md`（含 `done/` 归档）+ `AGENT.md` + 项目记忆文档（`ARCHITECTURE.md` / `PROJECT_NOTES.md` / `LONG_TERM_MEMORY.md`）；`--include-runs` 附带运行台账。归档目标与保留份数在 `config.yaml` 的 `archive` 节配置（`enabled` / `target` / `include_runs` / `keep_last`），也可在看板「设置 → 数据与合规 → 备份与归档」配置。归档是单向快照；恢复 = 手动下载后回灌 `tasks/` 与记忆文档（自动回灌后续再设计）。
+
+### 11.4 升级失败后的手动回退
+
+当前 Windows 发布包**未签名**。SHA256 只能检验下载文件是否完整，不能认证发布者；个人自签证书也不能消除公开下载时的 SmartScreen 提示。请只从你信任的发布源获取旧版本。
+
+1. 关闭 Orcsy，先把**完整数据目录和每个项目目录**复制到另一个安全位置。`backup-config` 只包含 `config.yaml` 与 `sessions.json`，不包含任务、技能库、运行台账和项目仓库；升级前自动备份为尽力而为，回退前请确认归档实际存在。
+2. 从可信发布源获取上一版安装包并核对摘要。保留新版本的安装目录和数据快照，不要让旧版本直接读取唯一一份新数据；旧版可能拒绝新版 `config_version`。
+3. 恢复对应的升级前数据/项目快照；若只恢复配置和会话，须先留好完整快照再运行 `orcsy restore-config <归档>`。安装上一版后运行 `orcsy validate`，再在看板确认项目和任务。验证失败时停止并恢复已保存的快照，不要直接修改唯一数据副本。
+
+### 11.5 发布验证与支持政策
+
+发布工作流会准备安装包并执行发布前 smoke 检查：验证每个附件的 SHA256 校验文件、检查 CHANGELOG 条目、解压 Linux amd64 tar.gz、运行 `python3 -m compileall`，再用打包内容执行 `--version`。它还会检查 Windows 更新包和 ARM64 压缩包中的必需文件。
+
+安装软件包前：
+
+1. 从你信任的发布源下载安装包及对应的 `.sha256` 文件。
+2. 用平台工具核对摘要（Linux 使用 `sha256sum`，Windows 使用 `certutil -hashfile <文件> SHA256`）。
+3. 测试安装与回退期间保留安装包和摘要文件的对应关系。
+4. 在发布检查清单中记录 Orcsy 版本、平台、包名、摘要结果、安装结果和回退结果。
+
+支持政策以 `CHANGELOG.md` 为准：1.x 只支持最新的 minor 版本，包括该 minor 的 patch 修复。新的 minor 发布后，旧 minor 不再接收 backport。0.x 不承诺 backport；需要修复时请升级到当前发布线。
+
+S4 生产观察是独立的 4–8 周证据周期。发布检查清单或 smoke 结果不能证明 S4 已完成。
+
+### 11.6 迁移到另一台电脑
+
+1. 在新电脑安装 Orcsy；
+2. 关闭程序；
+3. 把旧电脑的数据目录复制到新电脑对应位置；
+4. 打开 `config.yaml`，检查 `projects[].path` 是否要改成新电脑的路径；
+5. 启动程序，打开看板确认项目和任务都在。
+
+也可以用环境变量 `ORCSY_DATA_DIR` 把数据目录整体改到别的位置（例如移动硬盘）。
+
+---
+
+## 12. 常见问题与排查
+
+### 12.1 看板打不开 / 端口被占用
+
+- 确认程序在运行（托盘图标是否还在）；
+- 默认地址是 <http://127.0.0.1:5116>；
+- 如果端口被别的程序占用：
+  - 用配置端口启动：程序会自动换一个空闲端口，控制台会提示新端口；
+  - 用 `--port` 显式指定：如果被占用会直接报错退出（尊重你的选择）；
+- 如果占用端口的是另一个 Orcsy 实例：本次启动会直接取消并提示「检测到已有 Orcsy 实例」，避免两个实例同时扫描/执行同一批任务；确实要另起实例请用 `--port` 指定不同端口；
+- 右键托盘图标「退出」会同时停止看板服务并结束 Orcsy 进程（运行中的任务按中断处理，下次启动会重置重跑）；如果退出后浏览器里还能操作，说明你启动的是另一个独立实例，请先关掉它。
+
+### 12.2 任务一直「受阻」
+
+点开任务看「Agent 处理结果」和运行日志，常见原因：
+
+- 模型请求失败（超时、429、500、502、503、504）：程序会自动退避重试；仍失败才标受阻；
+- AI 判断信息不足、需要人工决策；
+- 审批被拒绝或超时；
+- 测试命令不存在或环境缺少工具链；
+- 合并冲突；
+- 任务在执行期间被修改（`stale_lease`）：提交前二次校验发现正文/依赖/模型已变化，本次不提交；确认改动后点「重新入队」。
+
+处理：
+
+1. 看日志定位原因；
+2. 修改任务描述，补充信息或缩小范围；
+3. 点「重新入队」，下一轮会优先重跑。
+
+### 12.3 审批没人处理会卡死吗
+
+不会。超过审批超时（默认 30 分钟）会自动拒绝，AI 会收到拒绝原因并调整方案或按受阻收尾。
+
+### 12.4 中途关机 / 强杀进程，任务会丢吗
+
+不会丢任务文件。执行进度会实时写进任务文件的「## 执行进度」；意外中断的任务在下次启动时会被重置回待办，重新排队。
+
+如果中断发生在**已经产生 WIP 提交或已经完成合并**之后，系统会保留 worktree 和断点标记，下次从现有成果继续（任务会被标记为续跑），不会从头重跑，也不会重复提交；如果中断发生在写代码阶段（还没有 WIP 提交），未提交的改动会按原有逻辑丢弃后重跑。
+
+### 12.5 国内网络拉依赖失败
+
+按顺序尝试：
+
+1. 设置页「镜像源管理与测速选源」→ 测速 → 应用最快源；
+2. 在「Agent 子进程环境变量」里配 `GOPROXY` / `PIP_INDEX_URL` / `npm_config_registry` / `HTTP_PROXY`；
+3. 打开「任务启动时自动把缺失的工具目录写入用户 PATH」；
+4. 如果公司有内网镜像，在镜像源页添加并测速。
+
+### 12.6 支持哪些模型
+
+- OpenAI 兼容协议：DeepSeek、智谱 GLM、Kimi、通义、OpenAI、Ollama、vLLM 等；
+- Anthropic 协议：Claude 官方及兼容服务。
+
+用「获取列表」和「测试连接」验证配置。
+
+### 12.7 外网 / 服务器部署要注意什么
+
+- 看板默认只监听 `127.0.0.1`，本机使用最安全；
+- 对外暴露必须设置 `web.auth_password`；
+- 非回环地址 + 空密码会拒绝启动；
+- 鉴权不替代 TLS，公网建议反向代理 + HTTPS；
+- 不要把 `config.yaml` 提交到仓库。
+
+### 12.8 合并冲突 / 推送失败
+
+- 提交和合并由系统执行，AI 不直接操作 Git；
+- 合并冲突时会保留 `arranger/<项目名>` 分支，任务标受阻，等人工处理；
+- 推送失败通常是凭据问题：HTTPS 用 token，SSH 用密钥；
+- 处理完后点「重新入队」。
+
+### 12.9 Windows 更新需要管理员权限吗
+
+- 装在用户可写目录：全程零 UAC；
+- 装在 `Program Files` 等系统目录：会弹一次 UAC，点「是」继续；取消则不更新，程序照常运行；
+- 更新失败会自动回滚并保留安装日志。
+
+### 12.10 能不用看板，只当命令行调度器吗
+
+可以：
+
+```bash
+orcsy run --config config.yaml          # 持续调度
+orcsy run --config config.yaml --once   # 单轮，适合 Windows 计划任务 / cron
+```
+
+看板模式也可以加 `--no-sched`，只保留手动「立即扫描」。
+
+### 12.11 托盘图标没出现 / 不想要托盘
+
+- 用 `--no-tray` 启动；
+- Docker 内自动关闭托盘；
+- 没有托盘不影响看板，直接访问地址即可；但系统通知也没有渠道。
+
+### 12.12 任务完成后代码去哪了
+
+- Git 项目（默认）：改动经独立审查后增量落地主分支工作区（未提交状态），由你在「待人工提交」页确认 commit/push；
+- Git 项目（开启 `commit_and_merge`）：审查通过后自动提交并合并回主分支，配置了远端还会推送；
+- 非 Git 项目：直接改在项目目录里，不提交；
+- Git 项目受阻/取消：临时副本被丢弃，项目主目录不变；
+- 非 Git 项目受阻/取消：没有临时副本，Agent 已经做的修改会留在项目目录里，需要你自行检查或还原。
+
+---
+
+## 13. 术语表
+
+| 术语            | 用大白话解释                                                 |
+| --------------- | ------------------------------------------------------------ |
+| 大模型 / LLM    | 提供 AI 能力的服务，例如 DeepSeek、GPT、Claude               |
+| API Key         | 调用大模型服务的「钥匙」，相当于账号密码                     |
+| base_url        | 大模型服务的「门口地址」                                     |
+| Agent           | 会自己看代码、改文件、跑命令的 AI 助手                       |
+| 任务（Task）    | 描述要做什么的任务文件；你手写 Markdown，或由远程 Issue 导入生成 |
+| 优先级（P0~P4） | 谁先做；P0 最急，P4 最不急                                   |
+| 状态（status）  | 任务现在到哪一步：待办、执行中、完成、受阻、取消             |
+| AGENT.md        | 项目的「员工手册」，告诉 AI 这个项目的规矩                   |
+| Git             | 代码版本管理工具，记录每次改动                               |
+| 仓库（repo）    | 用 Git 管理的项目文件夹                                      |
+| 提交（commit）  | 把一次改动记入 Git 历史                                      |
+| 分支（branch）  | Git 里的一条独立工作线                                       |
+| worktree        | 项目的临时工作副本，AI 在里面改代码，不污染主目录            |
+| Issue           | GitHub/Gitee 等平台上的问题单                                |
+| Token           | 大模型计费单位，可以粗略理解为「字数」                       |
+| 审批            | AI 做敏感操作前，停下来等你点「批准」或「拒绝」              |
+| 技能（Skill）   | 给 AI 的专项工作手册                                         |
+| 镜像源          | 国内加速下载的替代地址                                       |
+
+---
+
+## 14. 附录：任务模板与命令速查
+
+### 14.1 通用任务模板
+
+```markdown
+---
+title: 一句话说明要做什么
+priority: P2
+status: open
+labels: [bug]
+assignee:
+---
+
+## 背景 / 现象
+
+现在是什么情况？哪里不对？
+
+## 复现步骤（Bug 必填）
+
+1. …
+2. …
+3. …
+
+## 期望结果
+
+做成什么样算完成？
+
+## 验收标准
+
+- [ ] …
+- [ ] …
+
+## 约束
+
+- 只改哪些文件/模块；
+- 不要改哪些东西；
+- 必须通过哪个测试/构建命令。
+```
+
+### 14.2 常用命令速查
+
+```bash
+# 初始化（源码运行）
+uv run orcsy init --dir run
+
+# 校验配置与任务格式
+uv run orcsy validate --config run/config.yaml
+
+# 启动看板（含定时调度）
+uv run orcsy web --config run/config.yaml
+
+# 只跑一轮
+uv run orcsy run --config run/config.yaml --once
+
+# 持续调度（无看板）
+uv run orcsy run --config run/config.yaml
+
+# 换端口
+uv run orcsy web --config run/config.yaml --port 8080
+
+# 允许局域网访问（务必设置密码）
+uv run orcsy web --config run/config.yaml --host 0.0.0.0
+
+# 生成盲测评测报告与工件包
+uv run orcsy eval --manifest eval.yaml --out report.json --export bundle/
+
+# Docker
+docker compose up -d --build
+docker compose logs -f
+docker compose down
+
+# Linux systemd
+systemctl status orcsy
+sudo systemctl restart orcsy
+journalctl -u orcsy -f
+```
+
+### 14.3 最小配置示例
+
+```yaml
+llm:
+  provider: openai
+  # 首次启动自动迁移为 api_key_ref；也可直接填 secret://orcsy/llm/default
+  api_key: "sk-你的密钥"
+  base_url: https://api.deepseek.com/v1
+  model: deepseek-chat
+
+scheduler:
+  interval_seconds: 300
+  max_parallel_agents: 1
+
+web:
+  host: 127.0.0.1
+  port: 5116
+  open_browser: true
+  auth_password: ""
+
+projects:
+  - name: my-app
+    path: D:/Repos/my-app
+    enabled: true
+```
+
+> 更完整的配置项说明见仓库根目录的 `config.example.yaml` 和 `README.zh-CN.md`。
+
+---
+
+**把重复劳动交给 Orcsy，把时间留给更重要的事。**
